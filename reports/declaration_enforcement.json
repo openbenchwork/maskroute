@@ -1,0 +1,151 @@
+{
+  "all_probes_refused": true,
+  "all_signatures_require_declaration": true,
+  "inferred_mapping_api_symbols": [],
+  "inferred_mappings": 0,
+  "probes": [
+    {
+      "description": "trace_pipeline with declaration=None",
+      "expected_error": "DeclarationError",
+      "name": "trace_declaration_none",
+      "passed": true,
+      "raised_error": "DeclarationError",
+      "refused": true
+    },
+    {
+      "description": "trace_pipeline with a dataset name string instead of a declaration",
+      "expected_error": "DeclarationError",
+      "name": "trace_declaration_dataset_name",
+      "passed": true,
+      "raised_error": "DeclarationError",
+      "refused": true
+    },
+    {
+      "description": "trace_pipeline with empty declaration dict",
+      "expected_error": "DeclarationError",
+      "name": "trace_declaration_empty_dict",
+      "passed": true,
+      "raised_error": "DeclarationError",
+      "refused": true
+    },
+    {
+      "description": "Declaration.from_dict without a classes list",
+      "expected_error": "DeclarationError",
+      "name": "declaration_missing_classes",
+      "passed": true,
+      "raised_error": "DeclarationError",
+      "refused": true
+    },
+    {
+      "description": "Declaration.from_dict class entry missing target_id",
+      "expected_error": "DeclarationError",
+      "name": "declaration_missing_target_id",
+      "passed": true,
+      "raised_error": "DeclarationError",
+      "refused": true
+    },
+    {
+      "description": "Declaration with duplicate raw_value",
+      "expected_error": "DeclarationError",
+      "name": "declaration_duplicate_raw",
+      "passed": true,
+      "raised_error": "DeclarationError",
+      "refused": true
+    },
+    {
+      "description": "Declaration with duplicate class names",
+      "expected_error": "DeclarationError",
+      "name": "declaration_duplicate_name",
+      "passed": true,
+      "raised_error": "DeclarationError",
+      "refused": true
+    },
+    {
+      "description": "Declaration with non-contiguous target_ids",
+      "expected_error": "DeclarationError",
+      "name": "declaration_noncontiguous_targets",
+      "passed": true,
+      "raised_error": "DeclarationError",
+      "refused": true
+    },
+    {
+      "description": "Declaration where ignored_raw overlaps a class raw value",
+      "expected_error": "DeclarationError",
+      "name": "declaration_ignored_overlaps_class",
+      "passed": true,
+      "raised_error": "DeclarationError",
+      "refused": true
+    },
+    {
+      "description": "Declaration where ignore_index equals a valid target_id",
+      "expected_error": "DeclarationError",
+      "name": "declaration_ignore_index_collides_target",
+      "passed": true,
+      "raised_error": "DeclarationError",
+      "refused": true
+    },
+    {
+      "description": "Image containing undeclared raw value 99",
+      "expected_error": "UndeclaredValueError",
+      "name": "trace_undeclared_pixel_value",
+      "passed": true,
+      "raised_error": "UndeclaredValueError",
+      "refused": true
+    },
+    {
+      "description": "verify_repair with declaration=None",
+      "expected_error": "DeclarationError",
+      "name": "verify_repair_declaration_none",
+      "passed": true,
+      "raised_error": "DeclarationError",
+      "refused": true
+    },
+    {
+      "description": "propose_repair with declaration=None",
+      "expected_error": "DeclarationError",
+      "name": "propose_repair_declaration_none",
+      "passed": true,
+      "raised_error": "DeclarationError",
+      "refused": true
+    },
+    {
+      "description": "propose_repair with a dataset name string",
+      "expected_error": "DeclarationError",
+      "name": "propose_repair_dataset_name",
+      "passed": true,
+      "raised_error": "DeclarationError",
+      "refused": true
+    },
+    {
+      "description": "propose_repair with duplicate raw values",
+      "expected_error": "DeclarationError",
+      "name": "propose_repair_ambiguous_dict",
+      "passed": true,
+      "raised_error": "DeclarationError",
+      "refused": true
+    },
+    {
+      "description": "maskroute check CLI without --declaration",
+      "expected_error": "SystemExit",
+      "name": "cli_check_missing_declaration",
+      "passed": true,
+      "raised_error": "SystemExit:2",
+      "refused": true
+    },
+    {
+      "description": "maskroute repair CLI without --declaration",
+      "expected_error": "SystemExit",
+      "name": "cli_repair_missing_declaration",
+      "passed": true,
+      "raised_error": "SystemExit:2",
+      "refused": true
+    }
+  ],
+  "probes_passed": 17,
+  "probes_total": 17,
+  "signature_requires_declaration": {
+    "propose_repair": true,
+    "trace_pipeline": true,
+    "verify_repair": true
+  }
+}

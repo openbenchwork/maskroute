@@ -1,0 +1,2864 @@
+{
+  "all_class_zero_deleted": true,
+  "all_predicted_equal_observed": true,
+  "cases": {
+    "double_reduction_preconverted": {
+      "case": "double_reduction_preconverted",
+      "class_zero_deleted": true,
+      "class_zero_loss_supervised_channels": [],
+      "class_zero_name": "ade_class_001",
+      "class_zero_observed_channel": null,
+      "class_zero_observed_supervised": false,
+      "class_zero_processed_values": [
+        255
+      ],
+      "class_zero_raw_value": 1,
+      "config": {
+        "eval": {
+          "ignore_index": 255,
+          "label_map": null,
+          "num_classes": 150
+        },
+        "loss": {
+          "ignore_index": 255,
+          "num_classes": 150,
+          "reduction": "none"
+        },
+        "preprocess": {
+          "adapter": "hf_segformer",
+          "do_reduce_labels": true,
+          "lut": {
+            "0": 255,
+            "1": 0,
+            "10": 9,
+            "100": 99,
+            "101": 100,
+            "102": 101,
+            "103": 102,
+            "104": 103,
+            "105": 104,
+            "106": 105,
+            "107": 106,
+            "108": 107,
+            "109": 108,
+            "11": 10,
+            "110": 109,
+            "111": 110,
+            "112": 111,
+            "113": 112,
+            "114": 113,
+            "115": 114,
+            "116": 115,
+            "117": 116,
+            "118": 117,
+            "119": 118,
+            "12": 11,
+            "120": 119,
+            "121": 120,
+            "122": 121,
+            "123": 122,
+            "124": 123,
+            "125": 124,
+            "126": 125,
+            "127": 126,
+            "128": 127,
+            "129": 128,
+            "13": 12,
+            "130": 129,
+            "131": 130,
+            "132": 131,
+            "133": 132,
+            "134": 133,
+            "135": 134,
+            "136": 135,
+            "137": 136,
+            "138": 137,
+            "139": 138,
+            "14": 13,
+            "140": 139,
+            "141": 140,
+            "142": 141,
+            "143": 142,
+            "144": 143,
+            "145": 144,
+            "146": 145,
+            "147": 146,
+            "148": 147,
+            "149": 148,
+            "15": 14,
+            "150": 149,
+            "16": 15,
+            "17": 16,
+            "18": 17,
+            "19": 18,
+            "2": 1,
+            "20": 19,
+            "21": 20,
+            "22": 21,
+            "23": 22,
+            "24": 23,
+            "25": 24,
+            "26": 25,
+            "27": 26,
+            "28": 27,
+            "29": 28,
+            "3": 2,
+            "30": 29,
+            "31": 30,
+            "32": 31,
+            "33": 32,
+            "34": 33,
+            "35": 34,
+            "36": 35,
+            "37": 36,
+            "38": 37,
+            "39": 38,
+            "4": 3,
+            "40": 39,
+            "41": 40,
+            "42": 41,
+            "43": 42,
+            "44": 43,
+            "45": 44,
+            "46": 45,
+            "47": 46,
+            "48": 47,
+            "49": 48,
+            "5": 4,
+            "50": 49,
+            "51": 50,
+            "52": 51,
+            "53": 52,
+            "54": 53,
+            "55": 54,
+            "56": 55,
+            "57": 56,
+            "58": 57,
+            "59": 58,
+            "6": 5,
+            "60": 59,
+            "61": 60,
+            "62": 61,
+            "63": 62,
+            "64": 63,
+            "65": 64,
+            "66": 65,
+            "67": 66,
+            "68": 67,
+            "69": 68,
+            "7": 6,
+            "70": 69,
+            "71": 70,
+            "72": 71,
+            "73": 72,
+            "74": 73,
+            "75": 74,
+            "76": 75,
+            "77": 76,
+            "78": 77,
+            "79": 78,
+            "8": 7,
+            "80": 79,
+            "81": 80,
+            "82": 81,
+            "83": 82,
+            "84": 83,
+            "85": 84,
+            "86": 85,
+            "87": 86,
+            "88": 87,
+            "89": 88,
+            "9": 8,
+            "90": 89,
+            "91": 90,
+            "92": 91,
+            "93": 92,
+            "94": 93,
+            "95": 94,
+            "96": 95,
+            "97": 96,
+            "98": 97,
+            "99": 98
+          },
+          "resize": null,
+          "use_declared_lut": false
+        }
+      },
+      "declaration_name": "ade20k_style_one_based",
+      "finding_codes": {
+        "channel_unsupervised": 1,
+        "class_deleted_from_loss": 1,
+        "class_remapped": 150,
+        "class_wrong_supervised_channel": 149,
+        "eval_class_absent": 1,
+        "eval_class_dropped": 1,
+        "eval_class_remapped": 149
+      },
+      "findings_count": 452,
+      "hf_processor_class": "SegformerImageProcessor",
+      "loss_error": false,
+      "loss_function": "torch.nn.CrossEntropyLoss(reduction='none')",
+      "note": "ADE20K-style raw labels 1..150 are pre-converted to trainIds 0..149 (raw 0 ignored->255), then real SegformerImageProcessor(do_reduce_labels=True) reduces them a second time.",
+      "observations": [
+        {
+          "affected": true,
+          "class_name": "ade_class_001",
+          "observed_channel": null,
+          "observed_pattern": "ignored_all_zero",
+          "observed_supervised": false,
+          "raw_value": 1,
+          "target_id": 0
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_002",
+          "observed_channel": 0,
+          "observed_pattern": "negative_channel:0;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 2,
+          "target_id": 1
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_003",
+          "observed_channel": 1,
+          "observed_pattern": "negative_channel:1;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 3,
+          "target_id": 2
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_004",
+          "observed_channel": 2,
+          "observed_pattern": "negative_channel:2;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 4,
+          "target_id": 3
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_005",
+          "observed_channel": 3,
+          "observed_pattern": "negative_channel:3;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 5,
+          "target_id": 4
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_006",
+          "observed_channel": 4,
+          "observed_pattern": "negative_channel:4;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 6,
+          "target_id": 5
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_007",
+          "observed_channel": 5,
+          "observed_pattern": "negative_channel:5;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 7,
+          "target_id": 6
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_008",
+          "observed_channel": 6,
+          "observed_pattern": "negative_channel:6;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 8,
+          "target_id": 7
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_009",
+          "observed_channel": 7,
+          "observed_pattern": "negative_channel:7;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 9,
+          "target_id": 8
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_010",
+          "observed_channel": 8,
+          "observed_pattern": "negative_channel:8;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 10,
+          "target_id": 9
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_011",
+          "observed_channel": 9,
+          "observed_pattern": "negative_channel:9;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 11,
+          "target_id": 10
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_012",
+          "observed_channel": 10,
+          "observed_pattern": "negative_channel:10;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 12,
+          "target_id": 11
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_013",
+          "observed_channel": 11,
+          "observed_pattern": "negative_channel:11;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 13,
+          "target_id": 12
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_014",
+          "observed_channel": 12,
+          "observed_pattern": "negative_channel:12;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 14,
+          "target_id": 13
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_015",
+          "observed_channel": 13,
+          "observed_pattern": "negative_channel:13;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 15,
+          "target_id": 14
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_016",
+          "observed_channel": 14,
+          "observed_pattern": "negative_channel:14;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 16,
+          "target_id": 15
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_017",
+          "observed_channel": 15,
+          "observed_pattern": "negative_channel:15;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 17,
+          "target_id": 16
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_018",
+          "observed_channel": 16,
+          "observed_pattern": "negative_channel:16;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 18,
+          "target_id": 17
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_019",
+          "observed_channel": 17,
+          "observed_pattern": "negative_channel:17;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 19,
+          "target_id": 18
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_020",
+          "observed_channel": 18,
+          "observed_pattern": "negative_channel:18;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 20,
+          "target_id": 19
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_021",
+          "observed_channel": 19,
+          "observed_pattern": "negative_channel:19;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 21,
+          "target_id": 20
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_022",
+          "observed_channel": 20,
+          "observed_pattern": "negative_channel:20;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 22,
+          "target_id": 21
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_023",
+          "observed_channel": 21,
+          "observed_pattern": "negative_channel:21;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 23,
+          "target_id": 22
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_024",
+          "observed_channel": 22,
+          "observed_pattern": "negative_channel:22;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 24,
+          "target_id": 23
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_025",
+          "observed_channel": 23,
+          "observed_pattern": "negative_channel:23;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 25,
+          "target_id": 24
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_026",
+          "observed_channel": 24,
+          "observed_pattern": "negative_channel:24;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 26,
+          "target_id": 25
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_027",
+          "observed_channel": 25,
+          "observed_pattern": "negative_channel:25;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 27,
+          "target_id": 26
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_028",
+          "observed_channel": 26,
+          "observed_pattern": "negative_channel:26;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 28,
+          "target_id": 27
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_029",
+          "observed_channel": 27,
+          "observed_pattern": "negative_channel:27;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 29,
+          "target_id": 28
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_030",
+          "observed_channel": 28,
+          "observed_pattern": "negative_channel:28;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 30,
+          "target_id": 29
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_031",
+          "observed_channel": 29,
+          "observed_pattern": "negative_channel:29;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 31,
+          "target_id": 30
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_032",
+          "observed_channel": 30,
+          "observed_pattern": "negative_channel:30;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 32,
+          "target_id": 31
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_033",
+          "observed_channel": 31,
+          "observed_pattern": "negative_channel:31;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 33,
+          "target_id": 32
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_034",
+          "observed_channel": 32,
+          "observed_pattern": "negative_channel:32;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 34,
+          "target_id": 33
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_035",
+          "observed_channel": 33,
+          "observed_pattern": "negative_channel:33;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 35,
+          "target_id": 34
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_036",
+          "observed_channel": 34,
+          "observed_pattern": "negative_channel:34;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 36,
+          "target_id": 35
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_037",
+          "observed_channel": 35,
+          "observed_pattern": "negative_channel:35;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 37,
+          "target_id": 36
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_038",
+          "observed_channel": 36,
+          "observed_pattern": "negative_channel:36;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 38,
+          "target_id": 37
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_039",
+          "observed_channel": 37,
+          "observed_pattern": "negative_channel:37;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 39,
+          "target_id": 38
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_040",
+          "observed_channel": 38,
+          "observed_pattern": "negative_channel:38;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 40,
+          "target_id": 39
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_041",
+          "observed_channel": 39,
+          "observed_pattern": "negative_channel:39;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 41,
+          "target_id": 40
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_042",
+          "observed_channel": 40,
+          "observed_pattern": "negative_channel:40;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 42,
+          "target_id": 41
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_043",
+          "observed_channel": 41,
+          "observed_pattern": "negative_channel:41;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 43,
+          "target_id": 42
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_044",
+          "observed_channel": 42,
+          "observed_pattern": "negative_channel:42;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 44,
+          "target_id": 43
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_045",
+          "observed_channel": 43,
+          "observed_pattern": "negative_channel:43;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 45,
+          "target_id": 44
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_046",
+          "observed_channel": 44,
+          "observed_pattern": "negative_channel:44;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 46,
+          "target_id": 45
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_047",
+          "observed_channel": 45,
+          "observed_pattern": "negative_channel:45;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 47,
+          "target_id": 46
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_048",
+          "observed_channel": 46,
+          "observed_pattern": "negative_channel:46;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 48,
+          "target_id": 47
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_049",
+          "observed_channel": 47,
+          "observed_pattern": "negative_channel:47;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 49,
+          "target_id": 48
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_050",
+          "observed_channel": 48,
+          "observed_pattern": "negative_channel:48;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 50,
+          "target_id": 49
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_051",
+          "observed_channel": 49,
+          "observed_pattern": "negative_channel:49;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 51,
+          "target_id": 50
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_052",
+          "observed_channel": 50,
+          "observed_pattern": "negative_channel:50;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 52,
+          "target_id": 51
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_053",
+          "observed_channel": 51,
+          "observed_pattern": "negative_channel:51;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 53,
+          "target_id": 52
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_054",
+          "observed_channel": 52,
+          "observed_pattern": "negative_channel:52;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 54,
+          "target_id": 53
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_055",
+          "observed_channel": 53,
+          "observed_pattern": "negative_channel:53;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 55,
+          "target_id": 54
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_056",
+          "observed_channel": 54,
+          "observed_pattern": "negative_channel:54;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 56,
+          "target_id": 55
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_057",
+          "observed_channel": 55,
+          "observed_pattern": "negative_channel:55;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 57,
+          "target_id": 56
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_058",
+          "observed_channel": 56,
+          "observed_pattern": "negative_channel:56;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 58,
+          "target_id": 57
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_059",
+          "observed_channel": 57,
+          "observed_pattern": "negative_channel:57;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 59,
+          "target_id": 58
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_060",
+          "observed_channel": 58,
+          "observed_pattern": "negative_channel:58;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 60,
+          "target_id": 59
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_061",
+          "observed_channel": 59,
+          "observed_pattern": "negative_channel:59;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 61,
+          "target_id": 60
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_062",
+          "observed_channel": 60,
+          "observed_pattern": "negative_channel:60;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 62,
+          "target_id": 61
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_063",
+          "observed_channel": 61,
+          "observed_pattern": "negative_channel:61;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 63,
+          "target_id": 62
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_064",
+          "observed_channel": 62,
+          "observed_pattern": "negative_channel:62;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 64,
+          "target_id": 63
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_065",
+          "observed_channel": 63,
+          "observed_pattern": "negative_channel:63;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 65,
+          "target_id": 64
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_066",
+          "observed_channel": 64,
+          "observed_pattern": "negative_channel:64;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 66,
+          "target_id": 65
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_067",
+          "observed_channel": 65,
+          "observed_pattern": "negative_channel:65;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 67,
+          "target_id": 66
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_068",
+          "observed_channel": 66,
+          "observed_pattern": "negative_channel:66;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 68,
+          "target_id": 67
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_069",
+          "observed_channel": 67,
+          "observed_pattern": "negative_channel:67;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 69,
+          "target_id": 68
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_070",
+          "observed_channel": 68,
+          "observed_pattern": "negative_channel:68;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 70,
+          "target_id": 69
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_071",
+          "observed_channel": 69,
+          "observed_pattern": "negative_channel:69;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 71,
+          "target_id": 70
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_072",
+          "observed_channel": 70,
+          "observed_pattern": "negative_channel:70;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 72,
+          "target_id": 71
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_073",
+          "observed_channel": 71,
+          "observed_pattern": "negative_channel:71;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 73,
+          "target_id": 72
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_074",
+          "observed_channel": 72,
+          "observed_pattern": "negative_channel:72;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 74,
+          "target_id": 73
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_075",
+          "observed_channel": 73,
+          "observed_pattern": "negative_channel:73;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 75,
+          "target_id": 74
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_076",
+          "observed_channel": 74,
+          "observed_pattern": "negative_channel:74;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 76,
+          "target_id": 75
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_077",
+          "observed_channel": 75,
+          "observed_pattern": "negative_channel:75;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 77,
+          "target_id": 76
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_078",
+          "observed_channel": 76,
+          "observed_pattern": "negative_channel:76;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 78,
+          "target_id": 77
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_079",
+          "observed_channel": 77,
+          "observed_pattern": "negative_channel:77;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 79,
+          "target_id": 78
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_080",
+          "observed_channel": 78,
+          "observed_pattern": "negative_channel:78;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 80,
+          "target_id": 79
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_081",
+          "observed_channel": 79,
+          "observed_pattern": "negative_channel:79;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 81,
+          "target_id": 80
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_082",
+          "observed_channel": 80,
+          "observed_pattern": "negative_channel:80;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 82,
+          "target_id": 81
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_083",
+          "observed_channel": 81,
+          "observed_pattern": "negative_channel:81;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 83,
+          "target_id": 82
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_084",
+          "observed_channel": 82,
+          "observed_pattern": "negative_channel:82;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 84,
+          "target_id": 83
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_085",
+          "observed_channel": 83,
+          "observed_pattern": "negative_channel:83;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 85,
+          "target_id": 84
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_086",
+          "observed_channel": 84,
+          "observed_pattern": "negative_channel:84;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 86,
+          "target_id": 85
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_087",
+          "observed_channel": 85,
+          "observed_pattern": "negative_channel:85;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 87,
+          "target_id": 86
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_088",
+          "observed_channel": 86,
+          "observed_pattern": "negative_channel:86;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 88,
+          "target_id": 87
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_089",
+          "observed_channel": 87,
+          "observed_pattern": "negative_channel:87;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 89,
+          "target_id": 88
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_090",
+          "observed_channel": 88,
+          "observed_pattern": "negative_channel:88;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 90,
+          "target_id": 89
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_091",
+          "observed_channel": 89,
+          "observed_pattern": "negative_channel:89;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 91,
+          "target_id": 90
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_092",
+          "observed_channel": 90,
+          "observed_pattern": "negative_channel:90;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 92,
+          "target_id": 91
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_093",
+          "observed_channel": 91,
+          "observed_pattern": "negative_channel:91;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 93,
+          "target_id": 92
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_094",
+          "observed_channel": 92,
+          "observed_pattern": "negative_channel:92;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 94,
+          "target_id": 93
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_095",
+          "observed_channel": 93,
+          "observed_pattern": "negative_channel:93;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 95,
+          "target_id": 94
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_096",
+          "observed_channel": 94,
+          "observed_pattern": "negative_channel:94;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 96,
+          "target_id": 95
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_097",
+          "observed_channel": 95,
+          "observed_pattern": "negative_channel:95;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 97,
+          "target_id": 96
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_098",
+          "observed_channel": 96,
+          "observed_pattern": "negative_channel:96;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 98,
+          "target_id": 97
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_099",
+          "observed_channel": 97,
+          "observed_pattern": "negative_channel:97;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 99,
+          "target_id": 98
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_100",
+          "observed_channel": 98,
+          "observed_pattern": "negative_channel:98;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 100,
+          "target_id": 99
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_101",
+          "observed_channel": 99,
+          "observed_pattern": "negative_channel:99;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 101,
+          "target_id": 100
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_102",
+          "observed_channel": 100,
+          "observed_pattern": "negative_channel:100;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 102,
+          "target_id": 101
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_103",
+          "observed_channel": 101,
+          "observed_pattern": "negative_channel:101;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 103,
+          "target_id": 102
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_104",
+          "observed_channel": 102,
+          "observed_pattern": "negative_channel:102;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 104,
+          "target_id": 103
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_105",
+          "observed_channel": 103,
+          "observed_pattern": "negative_channel:103;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 105,
+          "target_id": 104
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_106",
+          "observed_channel": 104,
+          "observed_pattern": "negative_channel:104;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 106,
+          "target_id": 105
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_107",
+          "observed_channel": 105,
+          "observed_pattern": "negative_channel:105;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 107,
+          "target_id": 106
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_108",
+          "observed_channel": 106,
+          "observed_pattern": "negative_channel:106;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 108,
+          "target_id": 107
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_109",
+          "observed_channel": 107,
+          "observed_pattern": "negative_channel:107;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 109,
+          "target_id": 108
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_110",
+          "observed_channel": 108,
+          "observed_pattern": "negative_channel:108;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 110,
+          "target_id": 109
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_111",
+          "observed_channel": 109,
+          "observed_pattern": "negative_channel:109;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 111,
+          "target_id": 110
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_112",
+          "observed_channel": 110,
+          "observed_pattern": "negative_channel:110;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 112,
+          "target_id": 111
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_113",
+          "observed_channel": 111,
+          "observed_pattern": "negative_channel:111;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 113,
+          "target_id": 112
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_114",
+          "observed_channel": 112,
+          "observed_pattern": "negative_channel:112;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 114,
+          "target_id": 113
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_115",
+          "observed_channel": 113,
+          "observed_pattern": "negative_channel:113;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 115,
+          "target_id": 114
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_116",
+          "observed_channel": 114,
+          "observed_pattern": "negative_channel:114;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 116,
+          "target_id": 115
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_117",
+          "observed_channel": 115,
+          "observed_pattern": "negative_channel:115;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 117,
+          "target_id": 116
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_118",
+          "observed_channel": 116,
+          "observed_pattern": "negative_channel:116;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 118,
+          "target_id": 117
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_119",
+          "observed_channel": 117,
+          "observed_pattern": "negative_channel:117;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 119,
+          "target_id": 118
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_120",
+          "observed_channel": 118,
+          "observed_pattern": "negative_channel:118;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 120,
+          "target_id": 119
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_121",
+          "observed_channel": 119,
+          "observed_pattern": "negative_channel:119;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 121,
+          "target_id": 120
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_122",
+          "observed_channel": 120,
+          "observed_pattern": "negative_channel:120;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 122,
+          "target_id": 121
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_123",
+          "observed_channel": 121,
+          "observed_pattern": "negative_channel:121;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 123,
+          "target_id": 122
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_124",
+          "observed_channel": 122,
+          "observed_pattern": "negative_channel:122;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 124,
+          "target_id": 123
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_125",
+          "observed_channel": 123,
+          "observed_pattern": "negative_channel:123;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 125,
+          "target_id": 124
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_126",
+          "observed_channel": 124,
+          "observed_pattern": "negative_channel:124;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 126,
+          "target_id": 125
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_127",
+          "observed_channel": 125,
+          "observed_pattern": "negative_channel:125;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 127,
+          "target_id": 126
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_128",
+          "observed_channel": 126,
+          "observed_pattern": "negative_channel:126;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 128,
+          "target_id": 127
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_129",
+          "observed_channel": 127,
+          "observed_pattern": "negative_channel:127;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 129,
+          "target_id": 128
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_130",
+          "observed_channel": 128,
+          "observed_pattern": "negative_channel:128;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 130,
+          "target_id": 129
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_131",
+          "observed_channel": 129,
+          "observed_pattern": "negative_channel:129;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 131,
+          "target_id": 130
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_132",
+          "observed_channel": 130,
+          "observed_pattern": "negative_channel:130;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 132,
+          "target_id": 131
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_133",
+          "observed_channel": 131,
+          "observed_pattern": "negative_channel:131;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 133,
+          "target_id": 132
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_134",
+          "observed_channel": 132,
+          "observed_pattern": "negative_channel:132;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 134,
+          "target_id": 133
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_135",
+          "observed_channel": 133,
+          "observed_pattern": "negative_channel:133;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 135,
+          "target_id": 134
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_136",
+          "observed_channel": 134,
+          "observed_pattern": "negative_channel:134;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 136,
+          "target_id": 135
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_137",
+          "observed_channel": 135,
+          "observed_pattern": "negative_channel:135;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 137,
+          "target_id": 136
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_138",
+          "observed_channel": 136,
+          "observed_pattern": "negative_channel:136;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 138,
+          "target_id": 137
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_139",
+          "observed_channel": 137,
+          "observed_pattern": "negative_channel:137;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 139,
+          "target_id": 138
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_140",
+          "observed_channel": 138,
+          "observed_pattern": "negative_channel:138;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 140,
+          "target_id": 139
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_141",
+          "observed_channel": 139,
+          "observed_pattern": "negative_channel:139;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 141,
+          "target_id": 140
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_142",
+          "observed_channel": 140,
+          "observed_pattern": "negative_channel:140;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 142,
+          "target_id": 141
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_143",
+          "observed_channel": 141,
+          "observed_pattern": "negative_channel:141;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 143,
+          "target_id": 142
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_144",
+          "observed_channel": 142,
+          "observed_pattern": "negative_channel:142;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 144,
+          "target_id": 143
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_145",
+          "observed_channel": 143,
+          "observed_pattern": "negative_channel:143;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 145,
+          "target_id": 144
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_146",
+          "observed_channel": 144,
+          "observed_pattern": "negative_channel:144;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 146,
+          "target_id": 145
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_147",
+          "observed_channel": 145,
+          "observed_pattern": "negative_channel:145;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 147,
+          "target_id": 146
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_148",
+          "observed_channel": 146,
+          "observed_pattern": "negative_channel:146;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 148,
+          "target_id": 147
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_149",
+          "observed_channel": 147,
+          "observed_pattern": "negative_channel:147;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 149,
+          "target_id": 148
+        },
+        {
+          "affected": true,
+          "class_name": "ade_class_150",
+          "observed_channel": 148,
+          "observed_pattern": "negative_channel:148;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 150,
+          "target_id": 149
+        }
+      ],
+      "observed_affected_classes": [
+        "ade_class_001",
+        "ade_class_002",
+        "ade_class_003",
+        "ade_class_004",
+        "ade_class_005",
+        "ade_class_006",
+        "ade_class_007",
+        "ade_class_008",
+        "ade_class_009",
+        "ade_class_010",
+        "ade_class_011",
+        "ade_class_012",
+        "ade_class_013",
+        "ade_class_014",
+        "ade_class_015",
+        "ade_class_016",
+        "ade_class_017",
+        "ade_class_018",
+        "ade_class_019",
+        "ade_class_020",
+        "ade_class_021",
+        "ade_class_022",
+        "ade_class_023",
+        "ade_class_024",
+        "ade_class_025",
+        "ade_class_026",
+        "ade_class_027",
+        "ade_class_028",
+        "ade_class_029",
+        "ade_class_030",
+        "ade_class_031",
+        "ade_class_032",
+        "ade_class_033",
+        "ade_class_034",
+        "ade_class_035",
+        "ade_class_036",
+        "ade_class_037",
+        "ade_class_038",
+        "ade_class_039",
+        "ade_class_040",
+        "ade_class_041",
+        "ade_class_042",
+        "ade_class_043",
+        "ade_class_044",
+        "ade_class_045",
+        "ade_class_046",
+        "ade_class_047",
+        "ade_class_048",
+        "ade_class_049",
+        "ade_class_050",
+        "ade_class_051",
+        "ade_class_052",
+        "ade_class_053",
+        "ade_class_054",
+        "ade_class_055",
+        "ade_class_056",
+        "ade_class_057",
+        "ade_class_058",
+        "ade_class_059",
+        "ade_class_060",
+        "ade_class_061",
+        "ade_class_062",
+        "ade_class_063",
+        "ade_class_064",
+        "ade_class_065",
+        "ade_class_066",
+        "ade_class_067",
+        "ade_class_068",
+        "ade_class_069",
+        "ade_class_070",
+        "ade_class_071",
+        "ade_class_072",
+        "ade_class_073",
+        "ade_class_074",
+        "ade_class_075",
+        "ade_class_076",
+        "ade_class_077",
+        "ade_class_078",
+        "ade_class_079",
+        "ade_class_080",
+        "ade_class_081",
+        "ade_class_082",
+        "ade_class_083",
+        "ade_class_084",
+        "ade_class_085",
+        "ade_class_086",
+        "ade_class_087",
+        "ade_class_088",
+        "ade_class_089",
+        "ade_class_090",
+        "ade_class_091",
+        "ade_class_092",
+        "ade_class_093",
+        "ade_class_094",
+        "ade_class_095",
+        "ade_class_096",
+        "ade_class_097",
+        "ade_class_098",
+        "ade_class_099",
+        "ade_class_100",
+        "ade_class_101",
+        "ade_class_102",
+        "ade_class_103",
+        "ade_class_104",
+        "ade_class_105",
+        "ade_class_106",
+        "ade_class_107",
+        "ade_class_108",
+        "ade_class_109",
+        "ade_class_110",
+        "ade_class_111",
+        "ade_class_112",
+        "ade_class_113",
+        "ade_class_114",
+        "ade_class_115",
+        "ade_class_116",
+        "ade_class_117",
+        "ade_class_118",
+        "ade_class_119",
+        "ade_class_120",
+        "ade_class_121",
+        "ade_class_122",
+        "ade_class_123",
+        "ade_class_124",
+        "ade_class_125",
+        "ade_class_126",
+        "ade_class_127",
+        "ade_class_128",
+        "ade_class_129",
+        "ade_class_130",
+        "ade_class_131",
+        "ade_class_132",
+        "ade_class_133",
+        "ade_class_134",
+        "ade_class_135",
+        "ade_class_136",
+        "ade_class_137",
+        "ade_class_138",
+        "ade_class_139",
+        "ade_class_140",
+        "ade_class_141",
+        "ade_class_142",
+        "ade_class_143",
+        "ade_class_144",
+        "ade_class_145",
+        "ade_class_146",
+        "ade_class_147",
+        "ade_class_148",
+        "ade_class_149",
+        "ade_class_150"
+      ],
+      "png_mode": "L",
+      "predicted_affected_classes": [
+        "ade_class_001",
+        "ade_class_002",
+        "ade_class_003",
+        "ade_class_004",
+        "ade_class_005",
+        "ade_class_006",
+        "ade_class_007",
+        "ade_class_008",
+        "ade_class_009",
+        "ade_class_010",
+        "ade_class_011",
+        "ade_class_012",
+        "ade_class_013",
+        "ade_class_014",
+        "ade_class_015",
+        "ade_class_016",
+        "ade_class_017",
+        "ade_class_018",
+        "ade_class_019",
+        "ade_class_020",
+        "ade_class_021",
+        "ade_class_022",
+        "ade_class_023",
+        "ade_class_024",
+        "ade_class_025",
+        "ade_class_026",
+        "ade_class_027",
+        "ade_class_028",
+        "ade_class_029",
+        "ade_class_030",
+        "ade_class_031",
+        "ade_class_032",
+        "ade_class_033",
+        "ade_class_034",
+        "ade_class_035",
+        "ade_class_036",
+        "ade_class_037",
+        "ade_class_038",
+        "ade_class_039",
+        "ade_class_040",
+        "ade_class_041",
+        "ade_class_042",
+        "ade_class_043",
+        "ade_class_044",
+        "ade_class_045",
+        "ade_class_046",
+        "ade_class_047",
+        "ade_class_048",
+        "ade_class_049",
+        "ade_class_050",
+        "ade_class_051",
+        "ade_class_052",
+        "ade_class_053",
+        "ade_class_054",
+        "ade_class_055",
+        "ade_class_056",
+        "ade_class_057",
+        "ade_class_058",
+        "ade_class_059",
+        "ade_class_060",
+        "ade_class_061",
+        "ade_class_062",
+        "ade_class_063",
+        "ade_class_064",
+        "ade_class_065",
+        "ade_class_066",
+        "ade_class_067",
+        "ade_class_068",
+        "ade_class_069",
+        "ade_class_070",
+        "ade_class_071",
+        "ade_class_072",
+        "ade_class_073",
+        "ade_class_074",
+        "ade_class_075",
+        "ade_class_076",
+        "ade_class_077",
+        "ade_class_078",
+        "ade_class_079",
+        "ade_class_080",
+        "ade_class_081",
+        "ade_class_082",
+        "ade_class_083",
+        "ade_class_084",
+        "ade_class_085",
+        "ade_class_086",
+        "ade_class_087",
+        "ade_class_088",
+        "ade_class_089",
+        "ade_class_090",
+        "ade_class_091",
+        "ade_class_092",
+        "ade_class_093",
+        "ade_class_094",
+        "ade_class_095",
+        "ade_class_096",
+        "ade_class_097",
+        "ade_class_098",
+        "ade_class_099",
+        "ade_class_100",
+        "ade_class_101",
+        "ade_class_102",
+        "ade_class_103",
+        "ade_class_104",
+        "ade_class_105",
+        "ade_class_106",
+        "ade_class_107",
+        "ade_class_108",
+        "ade_class_109",
+        "ade_class_110",
+        "ade_class_111",
+        "ade_class_112",
+        "ade_class_113",
+        "ade_class_114",
+        "ade_class_115",
+        "ade_class_116",
+        "ade_class_117",
+        "ade_class_118",
+        "ade_class_119",
+        "ade_class_120",
+        "ade_class_121",
+        "ade_class_122",
+        "ade_class_123",
+        "ade_class_124",
+        "ade_class_125",
+        "ade_class_126",
+        "ade_class_127",
+        "ade_class_128",
+        "ade_class_129",
+        "ade_class_130",
+        "ade_class_131",
+        "ade_class_132",
+        "ade_class_133",
+        "ade_class_134",
+        "ade_class_135",
+        "ade_class_136",
+        "ade_class_137",
+        "ade_class_138",
+        "ade_class_139",
+        "ade_class_140",
+        "ade_class_141",
+        "ade_class_142",
+        "ade_class_143",
+        "ade_class_144",
+        "ade_class_145",
+        "ade_class_146",
+        "ade_class_147",
+        "ade_class_148",
+        "ade_class_149",
+        "ade_class_150"
+      ],
+      "predicted_equals_observed": true,
+      "preprocess_adapter": "hf_segformer",
+      "processed_in_range": true,
+      "processed_values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        255
+      ],
+      "sample_findings": [
+        {
+          "channel": 149,
+          "class_name": "ade_class_150",
+          "code": "channel_unsupervised",
+          "detail": "declared output channel 149 ('ade_class_150') receives no supervision from any declared class",
+          "raw_value": 150
+        },
+        {
+          "class_name": "ade_class_001",
+          "code": "class_deleted_from_loss",
+          "detail": "class 'ade_class_001' raw 1 is ignored by loss ignore_index=255 (processed values [255]); it supervises no loss channel",
+          "loss_ignore_index": 255,
+          "loss_ignored_values": [
+            255
+          ],
+          "raw_value": 1
+        },
+        {
+          "class_name": "ade_class_001",
+          "code": "class_remapped",
+          "detail": "class 'ade_class_001' raw 1 declared target 0 but observed processed values [255]",
+          "expected_processed": [
+            0
+          ],
+          "observed_processed": [
+            255
+          ],
+          "raw_value": 1
+        },
+        {
+          "class_name": "ade_class_002",
+          "code": "class_remapped",
+          "detail": "class 'ade_class_002' raw 2 declared target 1 but observed processed values [0]",
+          "expected_processed": [
+            1
+          ],
+          "observed_processed": [
+            0
+          ],
+          "raw_value": 2
+        },
+        {
+          "class_name": "ade_class_003",
+          "code": "class_remapped",
+          "detail": "class 'ade_class_003' raw 3 declared target 2 but observed processed values [1]",
+          "expected_processed": [
+            2
+          ],
+          "observed_processed": [
+            1
+          ],
+          "raw_value": 3
+        },
+        {
+          "class_name": "ade_class_004",
+          "code": "class_remapped",
+          "detail": "class 'ade_class_004' raw 4 declared target 3 but observed processed values [2]",
+          "expected_processed": [
+            3
+          ],
+          "observed_processed": [
+            2
+          ],
+          "raw_value": 4
+        },
+        {
+          "class_name": "ade_class_005",
+          "code": "class_remapped",
+          "detail": "class 'ade_class_005' raw 5 declared target 4 but observed processed values [3]",
+          "expected_processed": [
+            4
+          ],
+          "observed_processed": [
+            3
+          ],
+          "raw_value": 5
+        },
+        {
+          "class_name": "ade_class_006",
+          "code": "class_remapped",
+          "detail": "class 'ade_class_006' raw 6 declared target 5 but observed processed values [4]",
+          "expected_processed": [
+            5
+          ],
+          "observed_processed": [
+            4
+          ],
+          "raw_value": 6
+        },
+        {
+          "class_name": "ade_class_007",
+          "code": "class_remapped",
+          "detail": "class 'ade_class_007' raw 7 declared target 6 but observed processed values [5]",
+          "expected_processed": [
+            6
+          ],
+          "observed_processed": [
+            5
+          ],
+          "raw_value": 7
+        },
+        {
+          "class_name": "ade_class_008",
+          "code": "class_remapped",
+          "detail": "class 'ade_class_008' raw 8 declared target 7 but observed processed values [6]",
+          "expected_processed": [
+            7
+          ],
+          "observed_processed": [
+            6
+          ],
+          "raw_value": 8
+        },
+        {
+          "class_name": "ade_class_009",
+          "code": "class_remapped",
+          "detail": "class 'ade_class_009' raw 9 declared target 8 but observed processed values [7]",
+          "expected_processed": [
+            8
+          ],
+          "observed_processed": [
+            7
+          ],
+          "raw_value": 9
+        },
+        {
+          "class_name": "ade_class_010",
+          "code": "class_remapped",
+          "detail": "class 'ade_class_010' raw 10 declared target 9 but observed processed values [8]",
+          "expected_processed": [
+            9
+          ],
+          "observed_processed": [
+            8
+          ],
+          "raw_value": 10
+        }
+      ]
+    },
+    "inconsistent_loss_ignore_index": {
+      "case": "inconsistent_loss_ignore_index",
+      "class_zero_deleted": true,
+      "class_zero_loss_supervised_channels": [],
+      "class_zero_name": "road",
+      "class_zero_observed_channel": null,
+      "class_zero_observed_supervised": false,
+      "class_zero_processed_values": [
+        0
+      ],
+      "class_zero_raw_value": 0,
+      "config": {
+        "eval": {
+          "ignore_index": 255,
+          "label_map": null,
+          "num_classes": 19
+        },
+        "loss": {
+          "ignore_index": 0,
+          "num_classes": 19,
+          "reduction": "none"
+        },
+        "preprocess": {
+          "adapter": "hf_segformer",
+          "do_reduce_labels": false,
+          "lut": null,
+          "resize": null,
+          "use_declared_lut": true
+        }
+      },
+      "declaration_name": "cityscapes_train_ids",
+      "finding_codes": {
+        "channel_unsupervised": 1,
+        "class_deleted_from_loss": 1,
+        "loss_ignore_collides_valid_class": 1,
+        "loss_ignore_index_mismatch": 1
+      },
+      "findings_count": 4,
+      "hf_processor_class": "SegformerImageProcessor",
+      "loss_error": false,
+      "loss_function": "torch.nn.CrossEntropyLoss(reduction='none')",
+      "note": "Labels are correctly processed to trainIds 0..18 but CrossEntropyLoss(ignore_index=0) collides with class 0 (road), silently deleting class 0 from supervision. The raw-255 region is replaced by class 0 so CE runs without an out-of-range target error.",
+      "observations": [
+        {
+          "affected": true,
+          "class_name": "road",
+          "observed_channel": null,
+          "observed_pattern": "ignored_all_zero",
+          "observed_supervised": false,
+          "raw_value": 0,
+          "target_id": 0
+        },
+        {
+          "affected": false,
+          "class_name": "sidewalk",
+          "observed_channel": 1,
+          "observed_pattern": "negative_channel:1;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 1,
+          "target_id": 1
+        },
+        {
+          "affected": false,
+          "class_name": "building",
+          "observed_channel": 2,
+          "observed_pattern": "negative_channel:2;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 2,
+          "target_id": 2
+        },
+        {
+          "affected": false,
+          "class_name": "wall",
+          "observed_channel": 3,
+          "observed_pattern": "negative_channel:3;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 3,
+          "target_id": 3
+        },
+        {
+          "affected": false,
+          "class_name": "fence",
+          "observed_channel": 4,
+          "observed_pattern": "negative_channel:4;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 4,
+          "target_id": 4
+        },
+        {
+          "affected": false,
+          "class_name": "pole",
+          "observed_channel": 5,
+          "observed_pattern": "negative_channel:5;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 5,
+          "target_id": 5
+        },
+        {
+          "affected": false,
+          "class_name": "traffic light",
+          "observed_channel": 6,
+          "observed_pattern": "negative_channel:6;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 6,
+          "target_id": 6
+        },
+        {
+          "affected": false,
+          "class_name": "traffic sign",
+          "observed_channel": 7,
+          "observed_pattern": "negative_channel:7;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 7,
+          "target_id": 7
+        },
+        {
+          "affected": false,
+          "class_name": "vegetation",
+          "observed_channel": 8,
+          "observed_pattern": "negative_channel:8;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 8,
+          "target_id": 8
+        },
+        {
+          "affected": false,
+          "class_name": "terrain",
+          "observed_channel": 9,
+          "observed_pattern": "negative_channel:9;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 9,
+          "target_id": 9
+        },
+        {
+          "affected": false,
+          "class_name": "sky",
+          "observed_channel": 10,
+          "observed_pattern": "negative_channel:10;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 10,
+          "target_id": 10
+        },
+        {
+          "affected": false,
+          "class_name": "person",
+          "observed_channel": 11,
+          "observed_pattern": "negative_channel:11;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 11,
+          "target_id": 11
+        },
+        {
+          "affected": false,
+          "class_name": "rider",
+          "observed_channel": 12,
+          "observed_pattern": "negative_channel:12;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 12,
+          "target_id": 12
+        },
+        {
+          "affected": false,
+          "class_name": "car",
+          "observed_channel": 13,
+          "observed_pattern": "negative_channel:13;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 13,
+          "target_id": 13
+        },
+        {
+          "affected": false,
+          "class_name": "truck",
+          "observed_channel": 14,
+          "observed_pattern": "negative_channel:14;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 14,
+          "target_id": 14
+        },
+        {
+          "affected": false,
+          "class_name": "bus",
+          "observed_channel": 15,
+          "observed_pattern": "negative_channel:15;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 15,
+          "target_id": 15
+        },
+        {
+          "affected": false,
+          "class_name": "train",
+          "observed_channel": 16,
+          "observed_pattern": "negative_channel:16;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 16,
+          "target_id": 16
+        },
+        {
+          "affected": false,
+          "class_name": "motorcycle",
+          "observed_channel": 17,
+          "observed_pattern": "negative_channel:17;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 17,
+          "target_id": 17
+        },
+        {
+          "affected": false,
+          "class_name": "bicycle",
+          "observed_channel": 18,
+          "observed_pattern": "negative_channel:18;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 18,
+          "target_id": 18
+        }
+      ],
+      "observed_affected_classes": [
+        "road"
+      ],
+      "png_mode": "L",
+      "predicted_affected_classes": [
+        "road"
+      ],
+      "predicted_equals_observed": true,
+      "preprocess_adapter": "hf_segformer",
+      "processed_in_range": true,
+      "processed_values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "sample_findings": [
+        {
+          "channel": 0,
+          "class_name": "road",
+          "code": "channel_unsupervised",
+          "detail": "declared output channel 0 ('road') receives no supervision from any declared class",
+          "raw_value": 0
+        },
+        {
+          "class_name": "road",
+          "code": "class_deleted_from_loss",
+          "detail": "class 'road' raw 0 is ignored by loss ignore_index=0 (processed values [0]); it supervises no loss channel",
+          "loss_ignore_index": 0,
+          "loss_ignored_values": [
+            0
+          ],
+          "raw_value": 0
+        },
+        {
+          "channel": 0,
+          "class_name": "road",
+          "code": "loss_ignore_collides_valid_class",
+          "detail": "loss ignore_index=0 collides with declared class 'road' target_id 0",
+          "raw_value": 0
+        },
+        {
+          "code": "loss_ignore_index_mismatch",
+          "detail": "loss ignore_index=0 but declared ignore_index=255",
+          "expected": 255,
+          "observed": 0
+        }
+      ]
+    },
+    "segformer_inappropriate_reduction": {
+      "case": "segformer_inappropriate_reduction",
+      "class_zero_deleted": true,
+      "class_zero_loss_supervised_channels": [],
+      "class_zero_name": "road",
+      "class_zero_observed_channel": null,
+      "class_zero_observed_supervised": false,
+      "class_zero_processed_values": [
+        255
+      ],
+      "class_zero_raw_value": 0,
+      "config": {
+        "eval": {
+          "ignore_index": 255,
+          "label_map": null,
+          "num_classes": 19
+        },
+        "loss": {
+          "ignore_index": 255,
+          "num_classes": 19,
+          "reduction": "none"
+        },
+        "preprocess": {
+          "adapter": "hf_segformer",
+          "do_reduce_labels": true,
+          "lut": null,
+          "resize": null,
+          "use_declared_lut": false
+        }
+      },
+      "declaration_name": "cityscapes_train_ids",
+      "finding_codes": {
+        "channel_unsupervised": 1,
+        "class_deleted_from_loss": 1,
+        "class_remapped": 19,
+        "class_wrong_supervised_channel": 18,
+        "eval_class_absent": 1,
+        "eval_class_dropped": 1,
+        "eval_class_remapped": 18
+      },
+      "findings_count": 59,
+      "hf_processor_class": "SegformerImageProcessor",
+      "loss_error": false,
+      "loss_function": "torch.nn.CrossEntropyLoss(reduction='none')",
+      "note": "Cityscapes trainIds already use 0..18 with class 0=road valid; real SegformerImageProcessor(do_reduce_labels=True) maps raw 0 to 255 (ignore) and shifts every class.",
+      "observations": [
+        {
+          "affected": true,
+          "class_name": "road",
+          "observed_channel": null,
+          "observed_pattern": "ignored_all_zero",
+          "observed_supervised": false,
+          "raw_value": 0,
+          "target_id": 0
+        },
+        {
+          "affected": true,
+          "class_name": "sidewalk",
+          "observed_channel": 0,
+          "observed_pattern": "negative_channel:0;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 1,
+          "target_id": 1
+        },
+        {
+          "affected": true,
+          "class_name": "building",
+          "observed_channel": 1,
+          "observed_pattern": "negative_channel:1;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 2,
+          "target_id": 2
+        },
+        {
+          "affected": true,
+          "class_name": "wall",
+          "observed_channel": 2,
+          "observed_pattern": "negative_channel:2;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 3,
+          "target_id": 3
+        },
+        {
+          "affected": true,
+          "class_name": "fence",
+          "observed_channel": 3,
+          "observed_pattern": "negative_channel:3;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 4,
+          "target_id": 4
+        },
+        {
+          "affected": true,
+          "class_name": "pole",
+          "observed_channel": 4,
+          "observed_pattern": "negative_channel:4;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 5,
+          "target_id": 5
+        },
+        {
+          "affected": true,
+          "class_name": "traffic light",
+          "observed_channel": 5,
+          "observed_pattern": "negative_channel:5;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 6,
+          "target_id": 6
+        },
+        {
+          "affected": true,
+          "class_name": "traffic sign",
+          "observed_channel": 6,
+          "observed_pattern": "negative_channel:6;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 7,
+          "target_id": 7
+        },
+        {
+          "affected": true,
+          "class_name": "vegetation",
+          "observed_channel": 7,
+          "observed_pattern": "negative_channel:7;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 8,
+          "target_id": 8
+        },
+        {
+          "affected": true,
+          "class_name": "terrain",
+          "observed_channel": 8,
+          "observed_pattern": "negative_channel:8;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 9,
+          "target_id": 9
+        },
+        {
+          "affected": true,
+          "class_name": "sky",
+          "observed_channel": 9,
+          "observed_pattern": "negative_channel:9;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 10,
+          "target_id": 10
+        },
+        {
+          "affected": true,
+          "class_name": "person",
+          "observed_channel": 10,
+          "observed_pattern": "negative_channel:10;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 11,
+          "target_id": 11
+        },
+        {
+          "affected": true,
+          "class_name": "rider",
+          "observed_channel": 11,
+          "observed_pattern": "negative_channel:11;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 12,
+          "target_id": 12
+        },
+        {
+          "affected": true,
+          "class_name": "car",
+          "observed_channel": 12,
+          "observed_pattern": "negative_channel:12;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 13,
+          "target_id": 13
+        },
+        {
+          "affected": true,
+          "class_name": "truck",
+          "observed_channel": 13,
+          "observed_pattern": "negative_channel:13;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 14,
+          "target_id": 14
+        },
+        {
+          "affected": true,
+          "class_name": "bus",
+          "observed_channel": 14,
+          "observed_pattern": "negative_channel:14;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 15,
+          "target_id": 15
+        },
+        {
+          "affected": true,
+          "class_name": "train",
+          "observed_channel": 15,
+          "observed_pattern": "negative_channel:15;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 16,
+          "target_id": 16
+        },
+        {
+          "affected": true,
+          "class_name": "motorcycle",
+          "observed_channel": 16,
+          "observed_pattern": "negative_channel:16;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 17,
+          "target_id": 17
+        },
+        {
+          "affected": true,
+          "class_name": "bicycle",
+          "observed_channel": 17,
+          "observed_pattern": "negative_channel:17;all_channels_nonzero",
+          "observed_supervised": true,
+          "raw_value": 18,
+          "target_id": 18
+        }
+      ],
+      "observed_affected_classes": [
+        "bicycle",
+        "building",
+        "bus",
+        "car",
+        "fence",
+        "motorcycle",
+        "person",
+        "pole",
+        "rider",
+        "road",
+        "sidewalk",
+        "sky",
+        "terrain",
+        "traffic light",
+        "traffic sign",
+        "train",
+        "truck",
+        "vegetation",
+        "wall"
+      ],
+      "png_mode": "P",
+      "predicted_affected_classes": [
+        "bicycle",
+        "building",
+        "bus",
+        "car",
+        "fence",
+        "motorcycle",
+        "person",
+        "pole",
+        "rider",
+        "road",
+        "sidewalk",
+        "sky",
+        "terrain",
+        "traffic light",
+        "traffic sign",
+        "train",
+        "truck",
+        "vegetation",
+        "wall"
+      ],
+      "predicted_equals_observed": true,
+      "preprocess_adapter": "hf_segformer",
+      "processed_in_range": true,
+      "processed_values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        255
+      ],
+      "sample_findings": [
+        {
+          "channel": 18,
+          "class_name": "bicycle",
+          "code": "channel_unsupervised",
+          "detail": "declared output channel 18 ('bicycle') receives no supervision from any declared class",
+          "raw_value": 18
+        },
+        {
+          "class_name": "road",
+          "code": "class_deleted_from_loss",
+          "detail": "class 'road' raw 0 is ignored by loss ignore_index=255 (processed values [255]); it supervises no loss channel",
+          "loss_ignore_index": 255,
+          "loss_ignored_values": [
+            255
+          ],
+          "raw_value": 0
+        },
+        {
+          "class_name": "road",
+          "code": "class_remapped",
+          "detail": "class 'road' raw 0 declared target 0 but observed processed values [255]",
+          "expected_processed": [
+            0
+          ],
+          "observed_processed": [
+            255
+          ],
+          "raw_value": 0
+        },
+        {
+          "class_name": "sidewalk",
+          "code": "class_remapped",
+          "detail": "class 'sidewalk' raw 1 declared target 1 but observed processed values [0]",
+          "expected_processed": [
+            1
+          ],
+          "observed_processed": [
+            0
+          ],
+          "raw_value": 1
+        },
+        {
+          "class_name": "building",
+          "code": "class_remapped",
+          "detail": "class 'building' raw 2 declared target 2 but observed processed values [1]",
+          "expected_processed": [
+            2
+          ],
+          "observed_processed": [
+            1
+          ],
+          "raw_value": 2
+        },
+        {
+          "class_name": "wall",
+          "code": "class_remapped",
+          "detail": "class 'wall' raw 3 declared target 3 but observed processed values [2]",
+          "expected_processed": [
+            3
+          ],
+          "observed_processed": [
+            2
+          ],
+          "raw_value": 3
+        },
+        {
+          "class_name": "fence",
+          "code": "class_remapped",
+          "detail": "class 'fence' raw 4 declared target 4 but observed processed values [3]",
+          "expected_processed": [
+            4
+          ],
+          "observed_processed": [
+            3
+          ],
+          "raw_value": 4
+        },
+        {
+          "class_name": "pole",
+          "code": "class_remapped",
+          "detail": "class 'pole' raw 5 declared target 5 but observed processed values [4]",
+          "expected_processed": [
+            5
+          ],
+          "observed_processed": [
+            4
+          ],
+          "raw_value": 5
+        },
+        {
+          "class_name": "traffic light",
+          "code": "class_remapped",
+          "detail": "class 'traffic light' raw 6 declared target 6 but observed processed values [5]",
+          "expected_processed": [
+            6
+          ],
+          "observed_processed": [
+            5
+          ],
+          "raw_value": 6
+        },
+        {
+          "class_name": "traffic sign",
+          "code": "class_remapped",
+          "detail": "class 'traffic sign' raw 7 declared target 7 but observed processed values [6]",
+          "expected_processed": [
+            7
+          ],
+          "observed_processed": [
+            6
+          ],
+          "raw_value": 7
+        },
+        {
+          "class_name": "vegetation",
+          "code": "class_remapped",
+          "detail": "class 'vegetation' raw 8 declared target 8 but observed processed values [7]",
+          "expected_processed": [
+            8
+          ],
+          "observed_processed": [
+            7
+          ],
+          "raw_value": 8
+        },
+        {
+          "class_name": "terrain",
+          "code": "class_remapped",
+          "detail": "class 'terrain' raw 9 declared target 9 but observed processed values [8]",
+          "expected_processed": [
+            9
+          ],
+          "observed_processed": [
+            8
+          ],
+          "raw_value": 9
+        }
+      ]
+    }
+  },
+  "downloads_required": false,
+  "hf_processor_class": "SegformerImageProcessor",
+  "hf_processor_constructed_locally": true,
+  "real_hf_processor": true,
+  "real_torch_cross_entropy": true
+}

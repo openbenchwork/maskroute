@@ -1,0 +1,1404 @@
+{
+  "accidental_class_zero_deletion_detected": true,
+  "all_pairs_ok": true,
+  "deliberate_background_zero_findings": true,
+  "distinction_ok": true,
+  "method": "Same raw mask (values 0..8), same preprocessing callable/config and same loss/eval config; only the explicit declaration differs: clean declares raw 0 ignored (deliberate background), accidental declares raw 0 as class_0 with target 0 (deleted by reduction).",
+  "pairs": [
+    {
+      "accidental": {
+        "class_zero_deletion_detected": true,
+        "class_zero_deletion_findings": [
+          {
+            "class_name": "class_0",
+            "code": "class_deleted_from_loss",
+            "detail": "class 'class_0' raw 0 is ignored by loss ignore_index=255 (processed values [255]); it supervises no loss channel",
+            "loss_ignore_index": 255,
+            "loss_ignored_values": [
+              255
+            ],
+            "raw_value": 0
+          }
+        ],
+        "declaration_name": "probe_accidental_deleted_class0",
+        "finding_codes": {
+          "channel_unsupervised": 1,
+          "class_deleted_from_loss": 1,
+          "class_remapped": 8,
+          "class_wrong_supervised_channel": 7,
+          "eval_class_absent": 1,
+          "eval_class_dropped": 1,
+          "eval_class_remapped": 7,
+          "eval_ignored_raw_counted": 1,
+          "ignored_raw_remapped": 1,
+          "ignored_raw_supervised": 1
+        },
+        "findings_count": 29,
+        "ignored_background_leak_detected": true,
+        "ignored_raw_supervised_findings": [
+          {
+            "code": "ignored_raw_supervised",
+            "detail": "declared-ignored raw value 8 is supervised into loss channel(s) [7] via processed values [7]",
+            "observed_processed": [
+              7
+            ],
+            "raw_value": 8,
+            "supervised_channels": [
+              7
+            ]
+          }
+        ]
+      },
+      "accidental_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 0,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 1,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 2,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 3,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 4,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 5,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 6,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 7,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          8
+        ],
+        "name": "probe_accidental_deleted_class0"
+      },
+      "adapter": "pillow",
+      "clean": {
+        "clean": true,
+        "declaration_name": "probe_deliberate_background_ignored",
+        "deleted_class_names": [],
+        "finding_codes": {},
+        "findings_count": 0
+      },
+      "clean_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 1,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 2,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 3,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 4,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 5,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 6,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 7,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 8,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          0
+        ],
+        "name": "probe_deliberate_background_ignored"
+      },
+      "pair_id": "discrimination__pillow__L",
+      "pair_ok": true,
+      "pipeline_identical": true,
+      "png_mode": "L",
+      "processed_sha256_accidental": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "processed_sha256_clean": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "raw_mask_sha256": "9880474bceb8457b1418f0c786fa7108079c636cca20e1fdf4eebe84d15c7a01"
+    },
+    {
+      "accidental": {
+        "class_zero_deletion_detected": true,
+        "class_zero_deletion_findings": [
+          {
+            "class_name": "class_0",
+            "code": "class_deleted_from_loss",
+            "detail": "class 'class_0' raw 0 is ignored by loss ignore_index=255 (processed values [255]); it supervises no loss channel",
+            "loss_ignore_index": 255,
+            "loss_ignored_values": [
+              255
+            ],
+            "raw_value": 0
+          }
+        ],
+        "declaration_name": "probe_accidental_deleted_class0",
+        "finding_codes": {
+          "channel_unsupervised": 1,
+          "class_deleted_from_loss": 1,
+          "class_remapped": 8,
+          "class_wrong_supervised_channel": 7,
+          "eval_class_absent": 1,
+          "eval_class_dropped": 1,
+          "eval_class_remapped": 7,
+          "eval_ignored_raw_counted": 1,
+          "ignored_raw_remapped": 1,
+          "ignored_raw_supervised": 1
+        },
+        "findings_count": 29,
+        "ignored_background_leak_detected": true,
+        "ignored_raw_supervised_findings": [
+          {
+            "code": "ignored_raw_supervised",
+            "detail": "declared-ignored raw value 8 is supervised into loss channel(s) [7] via processed values [7]",
+            "observed_processed": [
+              7
+            ],
+            "raw_value": 8,
+            "supervised_channels": [
+              7
+            ]
+          }
+        ]
+      },
+      "accidental_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 0,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 1,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 2,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 3,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 4,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 5,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 6,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 7,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          8
+        ],
+        "name": "probe_accidental_deleted_class0"
+      },
+      "adapter": "pillow",
+      "clean": {
+        "clean": true,
+        "declaration_name": "probe_deliberate_background_ignored",
+        "deleted_class_names": [],
+        "finding_codes": {},
+        "findings_count": 0
+      },
+      "clean_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 1,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 2,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 3,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 4,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 5,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 6,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 7,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 8,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          0
+        ],
+        "name": "probe_deliberate_background_ignored"
+      },
+      "pair_id": "discrimination__pillow__P",
+      "pair_ok": true,
+      "pipeline_identical": true,
+      "png_mode": "P",
+      "processed_sha256_accidental": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "processed_sha256_clean": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "raw_mask_sha256": "9880474bceb8457b1418f0c786fa7108079c636cca20e1fdf4eebe84d15c7a01"
+    },
+    {
+      "accidental": {
+        "class_zero_deletion_detected": true,
+        "class_zero_deletion_findings": [
+          {
+            "class_name": "class_0",
+            "code": "class_deleted_from_loss",
+            "detail": "class 'class_0' raw 0 is ignored by loss ignore_index=255 (processed values [255]); it supervises no loss channel",
+            "loss_ignore_index": 255,
+            "loss_ignored_values": [
+              255
+            ],
+            "raw_value": 0
+          }
+        ],
+        "declaration_name": "probe_accidental_deleted_class0",
+        "finding_codes": {
+          "channel_unsupervised": 1,
+          "class_deleted_from_loss": 1,
+          "class_remapped": 8,
+          "class_wrong_supervised_channel": 7,
+          "eval_class_absent": 1,
+          "eval_class_dropped": 1,
+          "eval_class_remapped": 7,
+          "eval_ignored_raw_counted": 1,
+          "ignored_raw_remapped": 1,
+          "ignored_raw_supervised": 1
+        },
+        "findings_count": 29,
+        "ignored_background_leak_detected": true,
+        "ignored_raw_supervised_findings": [
+          {
+            "code": "ignored_raw_supervised",
+            "detail": "declared-ignored raw value 8 is supervised into loss channel(s) [7] via processed values [7]",
+            "observed_processed": [
+              7
+            ],
+            "raw_value": 8,
+            "supervised_channels": [
+              7
+            ]
+          }
+        ]
+      },
+      "accidental_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 0,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 1,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 2,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 3,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 4,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 5,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 6,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 7,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          8
+        ],
+        "name": "probe_accidental_deleted_class0"
+      },
+      "adapter": "numpy",
+      "clean": {
+        "clean": true,
+        "declaration_name": "probe_deliberate_background_ignored",
+        "deleted_class_names": [],
+        "finding_codes": {},
+        "findings_count": 0
+      },
+      "clean_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 1,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 2,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 3,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 4,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 5,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 6,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 7,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 8,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          0
+        ],
+        "name": "probe_deliberate_background_ignored"
+      },
+      "pair_id": "discrimination__numpy__L",
+      "pair_ok": true,
+      "pipeline_identical": true,
+      "png_mode": "L",
+      "processed_sha256_accidental": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "processed_sha256_clean": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "raw_mask_sha256": "9880474bceb8457b1418f0c786fa7108079c636cca20e1fdf4eebe84d15c7a01"
+    },
+    {
+      "accidental": {
+        "class_zero_deletion_detected": true,
+        "class_zero_deletion_findings": [
+          {
+            "class_name": "class_0",
+            "code": "class_deleted_from_loss",
+            "detail": "class 'class_0' raw 0 is ignored by loss ignore_index=255 (processed values [255]); it supervises no loss channel",
+            "loss_ignore_index": 255,
+            "loss_ignored_values": [
+              255
+            ],
+            "raw_value": 0
+          }
+        ],
+        "declaration_name": "probe_accidental_deleted_class0",
+        "finding_codes": {
+          "channel_unsupervised": 1,
+          "class_deleted_from_loss": 1,
+          "class_remapped": 8,
+          "class_wrong_supervised_channel": 7,
+          "eval_class_absent": 1,
+          "eval_class_dropped": 1,
+          "eval_class_remapped": 7,
+          "eval_ignored_raw_counted": 1,
+          "ignored_raw_remapped": 1,
+          "ignored_raw_supervised": 1
+        },
+        "findings_count": 29,
+        "ignored_background_leak_detected": true,
+        "ignored_raw_supervised_findings": [
+          {
+            "code": "ignored_raw_supervised",
+            "detail": "declared-ignored raw value 8 is supervised into loss channel(s) [7] via processed values [7]",
+            "observed_processed": [
+              7
+            ],
+            "raw_value": 8,
+            "supervised_channels": [
+              7
+            ]
+          }
+        ]
+      },
+      "accidental_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 0,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 1,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 2,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 3,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 4,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 5,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 6,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 7,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          8
+        ],
+        "name": "probe_accidental_deleted_class0"
+      },
+      "adapter": "numpy",
+      "clean": {
+        "clean": true,
+        "declaration_name": "probe_deliberate_background_ignored",
+        "deleted_class_names": [],
+        "finding_codes": {},
+        "findings_count": 0
+      },
+      "clean_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 1,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 2,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 3,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 4,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 5,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 6,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 7,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 8,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          0
+        ],
+        "name": "probe_deliberate_background_ignored"
+      },
+      "pair_id": "discrimination__numpy__P",
+      "pair_ok": true,
+      "pipeline_identical": true,
+      "png_mode": "P",
+      "processed_sha256_accidental": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "processed_sha256_clean": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "raw_mask_sha256": "9880474bceb8457b1418f0c786fa7108079c636cca20e1fdf4eebe84d15c7a01"
+    },
+    {
+      "accidental": {
+        "class_zero_deletion_detected": true,
+        "class_zero_deletion_findings": [
+          {
+            "class_name": "class_0",
+            "code": "class_deleted_from_loss",
+            "detail": "class 'class_0' raw 0 is ignored by loss ignore_index=255 (processed values [255]); it supervises no loss channel",
+            "loss_ignore_index": 255,
+            "loss_ignored_values": [
+              255
+            ],
+            "raw_value": 0
+          }
+        ],
+        "declaration_name": "probe_accidental_deleted_class0",
+        "finding_codes": {
+          "channel_unsupervised": 1,
+          "class_deleted_from_loss": 1,
+          "class_remapped": 8,
+          "class_wrong_supervised_channel": 7,
+          "eval_class_absent": 1,
+          "eval_class_dropped": 1,
+          "eval_class_remapped": 7,
+          "eval_ignored_raw_counted": 1,
+          "ignored_raw_remapped": 1,
+          "ignored_raw_supervised": 1
+        },
+        "findings_count": 29,
+        "ignored_background_leak_detected": true,
+        "ignored_raw_supervised_findings": [
+          {
+            "code": "ignored_raw_supervised",
+            "detail": "declared-ignored raw value 8 is supervised into loss channel(s) [7] via processed values [7]",
+            "observed_processed": [
+              7
+            ],
+            "raw_value": 8,
+            "supervised_channels": [
+              7
+            ]
+          }
+        ]
+      },
+      "accidental_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 0,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 1,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 2,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 3,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 4,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 5,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 6,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 7,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          8
+        ],
+        "name": "probe_accidental_deleted_class0"
+      },
+      "adapter": "torchvision",
+      "clean": {
+        "clean": true,
+        "declaration_name": "probe_deliberate_background_ignored",
+        "deleted_class_names": [],
+        "finding_codes": {},
+        "findings_count": 0
+      },
+      "clean_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 1,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 2,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 3,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 4,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 5,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 6,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 7,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 8,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          0
+        ],
+        "name": "probe_deliberate_background_ignored"
+      },
+      "pair_id": "discrimination__torchvision__L",
+      "pair_ok": true,
+      "pipeline_identical": true,
+      "png_mode": "L",
+      "processed_sha256_accidental": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "processed_sha256_clean": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "raw_mask_sha256": "9880474bceb8457b1418f0c786fa7108079c636cca20e1fdf4eebe84d15c7a01"
+    },
+    {
+      "accidental": {
+        "class_zero_deletion_detected": true,
+        "class_zero_deletion_findings": [
+          {
+            "class_name": "class_0",
+            "code": "class_deleted_from_loss",
+            "detail": "class 'class_0' raw 0 is ignored by loss ignore_index=255 (processed values [255]); it supervises no loss channel",
+            "loss_ignore_index": 255,
+            "loss_ignored_values": [
+              255
+            ],
+            "raw_value": 0
+          }
+        ],
+        "declaration_name": "probe_accidental_deleted_class0",
+        "finding_codes": {
+          "channel_unsupervised": 1,
+          "class_deleted_from_loss": 1,
+          "class_remapped": 8,
+          "class_wrong_supervised_channel": 7,
+          "eval_class_absent": 1,
+          "eval_class_dropped": 1,
+          "eval_class_remapped": 7,
+          "eval_ignored_raw_counted": 1,
+          "ignored_raw_remapped": 1,
+          "ignored_raw_supervised": 1
+        },
+        "findings_count": 29,
+        "ignored_background_leak_detected": true,
+        "ignored_raw_supervised_findings": [
+          {
+            "code": "ignored_raw_supervised",
+            "detail": "declared-ignored raw value 8 is supervised into loss channel(s) [7] via processed values [7]",
+            "observed_processed": [
+              7
+            ],
+            "raw_value": 8,
+            "supervised_channels": [
+              7
+            ]
+          }
+        ]
+      },
+      "accidental_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 0,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 1,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 2,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 3,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 4,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 5,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 6,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 7,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          8
+        ],
+        "name": "probe_accidental_deleted_class0"
+      },
+      "adapter": "torchvision",
+      "clean": {
+        "clean": true,
+        "declaration_name": "probe_deliberate_background_ignored",
+        "deleted_class_names": [],
+        "finding_codes": {},
+        "findings_count": 0
+      },
+      "clean_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 1,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 2,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 3,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 4,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 5,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 6,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 7,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 8,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          0
+        ],
+        "name": "probe_deliberate_background_ignored"
+      },
+      "pair_id": "discrimination__torchvision__P",
+      "pair_ok": true,
+      "pipeline_identical": true,
+      "png_mode": "P",
+      "processed_sha256_accidental": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "processed_sha256_clean": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "raw_mask_sha256": "9880474bceb8457b1418f0c786fa7108079c636cca20e1fdf4eebe84d15c7a01"
+    },
+    {
+      "accidental": {
+        "class_zero_deletion_detected": true,
+        "class_zero_deletion_findings": [
+          {
+            "class_name": "class_0",
+            "code": "class_deleted_from_loss",
+            "detail": "class 'class_0' raw 0 is ignored by loss ignore_index=255 (processed values [255]); it supervises no loss channel",
+            "loss_ignore_index": 255,
+            "loss_ignored_values": [
+              255
+            ],
+            "raw_value": 0
+          }
+        ],
+        "declaration_name": "probe_accidental_deleted_class0",
+        "finding_codes": {
+          "channel_unsupervised": 1,
+          "class_deleted_from_loss": 1,
+          "class_remapped": 8,
+          "class_wrong_supervised_channel": 7,
+          "eval_class_absent": 1,
+          "eval_class_dropped": 1,
+          "eval_class_remapped": 7,
+          "eval_ignored_raw_counted": 1,
+          "ignored_raw_remapped": 1,
+          "ignored_raw_supervised": 1
+        },
+        "findings_count": 29,
+        "ignored_background_leak_detected": true,
+        "ignored_raw_supervised_findings": [
+          {
+            "code": "ignored_raw_supervised",
+            "detail": "declared-ignored raw value 8 is supervised into loss channel(s) [7] via processed values [7]",
+            "observed_processed": [
+              7
+            ],
+            "raw_value": 8,
+            "supervised_channels": [
+              7
+            ]
+          }
+        ]
+      },
+      "accidental_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 0,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 1,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 2,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 3,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 4,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 5,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 6,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 7,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          8
+        ],
+        "name": "probe_accidental_deleted_class0"
+      },
+      "adapter": "hf_segformer",
+      "clean": {
+        "clean": true,
+        "declaration_name": "probe_deliberate_background_ignored",
+        "deleted_class_names": [],
+        "finding_codes": {},
+        "findings_count": 0
+      },
+      "clean_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 1,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 2,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 3,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 4,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 5,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 6,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 7,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 8,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          0
+        ],
+        "name": "probe_deliberate_background_ignored"
+      },
+      "pair_id": "discrimination__hf_segformer__L",
+      "pair_ok": true,
+      "pipeline_identical": true,
+      "png_mode": "L",
+      "processed_sha256_accidental": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "processed_sha256_clean": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "raw_mask_sha256": "9880474bceb8457b1418f0c786fa7108079c636cca20e1fdf4eebe84d15c7a01"
+    },
+    {
+      "accidental": {
+        "class_zero_deletion_detected": true,
+        "class_zero_deletion_findings": [
+          {
+            "class_name": "class_0",
+            "code": "class_deleted_from_loss",
+            "detail": "class 'class_0' raw 0 is ignored by loss ignore_index=255 (processed values [255]); it supervises no loss channel",
+            "loss_ignore_index": 255,
+            "loss_ignored_values": [
+              255
+            ],
+            "raw_value": 0
+          }
+        ],
+        "declaration_name": "probe_accidental_deleted_class0",
+        "finding_codes": {
+          "channel_unsupervised": 1,
+          "class_deleted_from_loss": 1,
+          "class_remapped": 8,
+          "class_wrong_supervised_channel": 7,
+          "eval_class_absent": 1,
+          "eval_class_dropped": 1,
+          "eval_class_remapped": 7,
+          "eval_ignored_raw_counted": 1,
+          "ignored_raw_remapped": 1,
+          "ignored_raw_supervised": 1
+        },
+        "findings_count": 29,
+        "ignored_background_leak_detected": true,
+        "ignored_raw_supervised_findings": [
+          {
+            "code": "ignored_raw_supervised",
+            "detail": "declared-ignored raw value 8 is supervised into loss channel(s) [7] via processed values [7]",
+            "observed_processed": [
+              7
+            ],
+            "raw_value": 8,
+            "supervised_channels": [
+              7
+            ]
+          }
+        ]
+      },
+      "accidental_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 0,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 1,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 2,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 3,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 4,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 5,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 6,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 7,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          8
+        ],
+        "name": "probe_accidental_deleted_class0"
+      },
+      "adapter": "hf_segformer",
+      "clean": {
+        "clean": true,
+        "declaration_name": "probe_deliberate_background_ignored",
+        "deleted_class_names": [],
+        "finding_codes": {},
+        "findings_count": 0
+      },
+      "clean_declaration": {
+        "classes": [
+          {
+            "eval_id": 0,
+            "name": "class_0",
+            "raw_value": 1,
+            "target_id": 0
+          },
+          {
+            "eval_id": 1,
+            "name": "class_1",
+            "raw_value": 2,
+            "target_id": 1
+          },
+          {
+            "eval_id": 2,
+            "name": "class_2",
+            "raw_value": 3,
+            "target_id": 2
+          },
+          {
+            "eval_id": 3,
+            "name": "class_3",
+            "raw_value": 4,
+            "target_id": 3
+          },
+          {
+            "eval_id": 4,
+            "name": "class_4",
+            "raw_value": 5,
+            "target_id": 4
+          },
+          {
+            "eval_id": 5,
+            "name": "class_5",
+            "raw_value": 6,
+            "target_id": 5
+          },
+          {
+            "eval_id": 6,
+            "name": "class_6",
+            "raw_value": 7,
+            "target_id": 6
+          },
+          {
+            "eval_id": 7,
+            "name": "class_7",
+            "raw_value": 8,
+            "target_id": 7
+          }
+        ],
+        "ignore_index": 255,
+        "ignored_raw": [
+          0
+        ],
+        "name": "probe_deliberate_background_ignored"
+      },
+      "pair_id": "discrimination__hf_segformer__P",
+      "pair_ok": true,
+      "pipeline_identical": true,
+      "png_mode": "P",
+      "processed_sha256_accidental": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "processed_sha256_clean": "b33866da92e51aed09d60ed40865c57b39ba9b6fb1bec8144c8e5be3abf1dea6",
+      "raw_mask_sha256": "9880474bceb8457b1418f0c786fa7108079c636cca20e1fdf4eebe84d15c7a01"
+    }
+  ],
+  "pairs_ok": 8,
+  "pairs_total": 8,
+  "pipeline_identical_all": true
+}

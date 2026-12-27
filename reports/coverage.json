@@ -1,0 +1,2218 @@
+{
+  "all_conventions_clean": true,
+  "cityscapes_metadata_sha256": "e7a754f5b20f133943ee4a895b2fcbbae84bf4ad4c0359e10eeba1108e7f84ca",
+  "cityscapes_metadata_source": "torchvision.datasets.Cityscapes.classes",
+  "cityscapes_training_class_count": 19,
+  "cityscapes_training_classes": [
+    {
+      "category": "flat",
+      "name": "road",
+      "raw_id": 7,
+      "train_id": 0
+    },
+    {
+      "category": "flat",
+      "name": "sidewalk",
+      "raw_id": 8,
+      "train_id": 1
+    },
+    {
+      "category": "construction",
+      "name": "building",
+      "raw_id": 11,
+      "train_id": 2
+    },
+    {
+      "category": "construction",
+      "name": "wall",
+      "raw_id": 12,
+      "train_id": 3
+    },
+    {
+      "category": "construction",
+      "name": "fence",
+      "raw_id": 13,
+      "train_id": 4
+    },
+    {
+      "category": "object",
+      "name": "pole",
+      "raw_id": 17,
+      "train_id": 5
+    },
+    {
+      "category": "object",
+      "name": "traffic light",
+      "raw_id": 19,
+      "train_id": 6
+    },
+    {
+      "category": "object",
+      "name": "traffic sign",
+      "raw_id": 20,
+      "train_id": 7
+    },
+    {
+      "category": "nature",
+      "name": "vegetation",
+      "raw_id": 21,
+      "train_id": 8
+    },
+    {
+      "category": "nature",
+      "name": "terrain",
+      "raw_id": 22,
+      "train_id": 9
+    },
+    {
+      "category": "sky",
+      "name": "sky",
+      "raw_id": 23,
+      "train_id": 10
+    },
+    {
+      "category": "human",
+      "name": "person",
+      "raw_id": 24,
+      "train_id": 11
+    },
+    {
+      "category": "human",
+      "name": "rider",
+      "raw_id": 25,
+      "train_id": 12
+    },
+    {
+      "category": "vehicle",
+      "name": "car",
+      "raw_id": 26,
+      "train_id": 13
+    },
+    {
+      "category": "vehicle",
+      "name": "truck",
+      "raw_id": 27,
+      "train_id": 14
+    },
+    {
+      "category": "vehicle",
+      "name": "bus",
+      "raw_id": 28,
+      "train_id": 15
+    },
+    {
+      "category": "vehicle",
+      "name": "train",
+      "raw_id": 31,
+      "train_id": 16
+    },
+    {
+      "category": "vehicle",
+      "name": "motorcycle",
+      "raw_id": 32,
+      "train_id": 17
+    },
+    {
+      "category": "vehicle",
+      "name": "bicycle",
+      "raw_id": 33,
+      "train_id": 18
+    }
+  ],
+  "conventions": [
+    {
+      "adapters_tested": [
+        "hf_segformer",
+        "numpy",
+        "pillow",
+        "torchvision"
+      ],
+      "all_cases_clean": true,
+      "cases": [
+        {
+          "adapter": "pillow",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_train_ids__pillow__L",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        },
+        {
+          "adapter": "pillow",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_train_ids__pillow__P",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        },
+        {
+          "adapter": "numpy",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_train_ids__numpy__L",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        },
+        {
+          "adapter": "numpy",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_train_ids__numpy__P",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        },
+        {
+          "adapter": "torchvision",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_train_ids__torchvision__L",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        },
+        {
+          "adapter": "torchvision",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_train_ids__torchvision__P",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        },
+        {
+          "adapter": "hf_segformer",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_train_ids__hf_segformer__L",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        },
+        {
+          "adapter": "hf_segformer",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_train_ids__hf_segformer__P",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        }
+      ],
+      "classes": [
+        {
+          "eval_id": 0,
+          "name": "road",
+          "raw_value": 0,
+          "target_id": 0
+        },
+        {
+          "eval_id": 1,
+          "name": "sidewalk",
+          "raw_value": 1,
+          "target_id": 1
+        },
+        {
+          "eval_id": 2,
+          "name": "building",
+          "raw_value": 2,
+          "target_id": 2
+        },
+        {
+          "eval_id": 3,
+          "name": "wall",
+          "raw_value": 3,
+          "target_id": 3
+        },
+        {
+          "eval_id": 4,
+          "name": "fence",
+          "raw_value": 4,
+          "target_id": 4
+        },
+        {
+          "eval_id": 5,
+          "name": "pole",
+          "raw_value": 5,
+          "target_id": 5
+        },
+        {
+          "eval_id": 6,
+          "name": "traffic light",
+          "raw_value": 6,
+          "target_id": 6
+        },
+        {
+          "eval_id": 7,
+          "name": "traffic sign",
+          "raw_value": 7,
+          "target_id": 7
+        },
+        {
+          "eval_id": 8,
+          "name": "vegetation",
+          "raw_value": 8,
+          "target_id": 8
+        },
+        {
+          "eval_id": 9,
+          "name": "terrain",
+          "raw_value": 9,
+          "target_id": 9
+        },
+        {
+          "eval_id": 10,
+          "name": "sky",
+          "raw_value": 10,
+          "target_id": 10
+        },
+        {
+          "eval_id": 11,
+          "name": "person",
+          "raw_value": 11,
+          "target_id": 11
+        },
+        {
+          "eval_id": 12,
+          "name": "rider",
+          "raw_value": 12,
+          "target_id": 12
+        },
+        {
+          "eval_id": 13,
+          "name": "car",
+          "raw_value": 13,
+          "target_id": 13
+        },
+        {
+          "eval_id": 14,
+          "name": "truck",
+          "raw_value": 14,
+          "target_id": 14
+        },
+        {
+          "eval_id": 15,
+          "name": "bus",
+          "raw_value": 15,
+          "target_id": 15
+        },
+        {
+          "eval_id": 16,
+          "name": "train",
+          "raw_value": 16,
+          "target_id": 16
+        },
+        {
+          "eval_id": 17,
+          "name": "motorcycle",
+          "raw_value": 17,
+          "target_id": 17
+        },
+        {
+          "eval_id": 18,
+          "name": "bicycle",
+          "raw_value": 18,
+          "target_id": 18
+        }
+      ],
+      "convention_id": "cityscapes_train_ids",
+      "ignore_index": 255,
+      "ignored_raw": [
+        255
+      ],
+      "kind": "cityscapes_training_ids",
+      "notes": "Torchvision Cityscapes 19 training class names/trainIds; PNG values are trainIds 0..18, 255 ignored.",
+      "num_classes": 19,
+      "png_modes_tested": [
+        "L",
+        "P"
+      ],
+      "size": 64
+    },
+    {
+      "adapters_tested": [
+        "hf_segformer",
+        "numpy",
+        "pillow",
+        "torchvision"
+      ],
+      "all_cases_clean": true,
+      "cases": [
+        {
+          "adapter": "pillow",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_raw_ids__pillow__L",
+          "class_pixels": 3136,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 3136,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        },
+        {
+          "adapter": "pillow",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_raw_ids__pillow__P",
+          "class_pixels": 3136,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 3136,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        },
+        {
+          "adapter": "numpy",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_raw_ids__numpy__L",
+          "class_pixels": 3136,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 3136,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        },
+        {
+          "adapter": "numpy",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_raw_ids__numpy__P",
+          "class_pixels": 3136,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 3136,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        },
+        {
+          "adapter": "torchvision",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_raw_ids__torchvision__L",
+          "class_pixels": 3136,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 3136,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        },
+        {
+          "adapter": "torchvision",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_raw_ids__torchvision__P",
+          "class_pixels": 3136,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 3136,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        },
+        {
+          "adapter": "hf_segformer",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_raw_ids__hf_segformer__L",
+          "class_pixels": 3136,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 3136,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        },
+        {
+          "adapter": "hf_segformer",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "cityscapes_raw_ids__hf_segformer__P",
+          "class_pixels": 3136,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 3136,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 20
+        }
+      ],
+      "classes": [
+        {
+          "eval_id": 0,
+          "name": "road",
+          "raw_value": 7,
+          "target_id": 0
+        },
+        {
+          "eval_id": 1,
+          "name": "sidewalk",
+          "raw_value": 8,
+          "target_id": 1
+        },
+        {
+          "eval_id": 2,
+          "name": "building",
+          "raw_value": 11,
+          "target_id": 2
+        },
+        {
+          "eval_id": 3,
+          "name": "wall",
+          "raw_value": 12,
+          "target_id": 3
+        },
+        {
+          "eval_id": 4,
+          "name": "fence",
+          "raw_value": 13,
+          "target_id": 4
+        },
+        {
+          "eval_id": 5,
+          "name": "pole",
+          "raw_value": 17,
+          "target_id": 5
+        },
+        {
+          "eval_id": 6,
+          "name": "traffic light",
+          "raw_value": 19,
+          "target_id": 6
+        },
+        {
+          "eval_id": 7,
+          "name": "traffic sign",
+          "raw_value": 20,
+          "target_id": 7
+        },
+        {
+          "eval_id": 8,
+          "name": "vegetation",
+          "raw_value": 21,
+          "target_id": 8
+        },
+        {
+          "eval_id": 9,
+          "name": "terrain",
+          "raw_value": 22,
+          "target_id": 9
+        },
+        {
+          "eval_id": 10,
+          "name": "sky",
+          "raw_value": 23,
+          "target_id": 10
+        },
+        {
+          "eval_id": 11,
+          "name": "person",
+          "raw_value": 24,
+          "target_id": 11
+        },
+        {
+          "eval_id": 12,
+          "name": "rider",
+          "raw_value": 25,
+          "target_id": 12
+        },
+        {
+          "eval_id": 13,
+          "name": "car",
+          "raw_value": 26,
+          "target_id": 13
+        },
+        {
+          "eval_id": 14,
+          "name": "truck",
+          "raw_value": 27,
+          "target_id": 14
+        },
+        {
+          "eval_id": 15,
+          "name": "bus",
+          "raw_value": 28,
+          "target_id": 15
+        },
+        {
+          "eval_id": 16,
+          "name": "train",
+          "raw_value": 31,
+          "target_id": 16
+        },
+        {
+          "eval_id": 17,
+          "name": "motorcycle",
+          "raw_value": 32,
+          "target_id": 17
+        },
+        {
+          "eval_id": 18,
+          "name": "bicycle",
+          "raw_value": 33,
+          "target_id": 18
+        }
+      ],
+      "convention_id": "cityscapes_raw_ids",
+      "ignore_index": 255,
+      "ignored_raw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        14,
+        15,
+        16,
+        18,
+        29,
+        30
+      ],
+      "kind": "cityscapes_raw_ids",
+      "notes": "Torchvision Cityscapes raw label ids 7..33 mapped to trainIds 0..18; void raw ids ignored.",
+      "num_classes": 19,
+      "png_modes_tested": [
+        "L",
+        "P"
+      ],
+      "size": 64
+    },
+    {
+      "adapters_tested": [
+        "hf_segformer",
+        "numpy",
+        "pillow",
+        "torchvision"
+      ],
+      "all_cases_clean": true,
+      "cases": [
+        {
+          "adapter": "pillow",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "ade20k_style_one_based__pillow__L",
+          "class_pixels": 16320,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 16320,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 151
+        },
+        {
+          "adapter": "pillow",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "ade20k_style_one_based__pillow__P",
+          "class_pixels": 16320,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 16320,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 151
+        },
+        {
+          "adapter": "numpy",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "ade20k_style_one_based__numpy__L",
+          "class_pixels": 16320,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 16320,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 151
+        },
+        {
+          "adapter": "numpy",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "ade20k_style_one_based__numpy__P",
+          "class_pixels": 16320,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 16320,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 151
+        },
+        {
+          "adapter": "torchvision",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "ade20k_style_one_based__torchvision__L",
+          "class_pixels": 16320,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 16320,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 151
+        },
+        {
+          "adapter": "torchvision",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "ade20k_style_one_based__torchvision__P",
+          "class_pixels": 16320,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 16320,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 151
+        },
+        {
+          "adapter": "hf_segformer",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "ade20k_style_one_based__hf_segformer__L",
+          "class_pixels": 16320,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 16320,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 151
+        },
+        {
+          "adapter": "hf_segformer",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "ade20k_style_one_based__hf_segformer__P",
+          "class_pixels": 16320,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 16320,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 151
+        }
+      ],
+      "classes": [
+        {
+          "eval_id": 0,
+          "name": "ade_class_001",
+          "raw_value": 1,
+          "target_id": 0
+        },
+        {
+          "eval_id": 1,
+          "name": "ade_class_002",
+          "raw_value": 2,
+          "target_id": 1
+        },
+        {
+          "eval_id": 2,
+          "name": "ade_class_003",
+          "raw_value": 3,
+          "target_id": 2
+        },
+        {
+          "eval_id": 3,
+          "name": "ade_class_004",
+          "raw_value": 4,
+          "target_id": 3
+        },
+        {
+          "eval_id": 4,
+          "name": "ade_class_005",
+          "raw_value": 5,
+          "target_id": 4
+        },
+        {
+          "eval_id": 5,
+          "name": "ade_class_006",
+          "raw_value": 6,
+          "target_id": 5
+        },
+        {
+          "eval_id": 6,
+          "name": "ade_class_007",
+          "raw_value": 7,
+          "target_id": 6
+        },
+        {
+          "eval_id": 7,
+          "name": "ade_class_008",
+          "raw_value": 8,
+          "target_id": 7
+        },
+        {
+          "eval_id": 8,
+          "name": "ade_class_009",
+          "raw_value": 9,
+          "target_id": 8
+        },
+        {
+          "eval_id": 9,
+          "name": "ade_class_010",
+          "raw_value": 10,
+          "target_id": 9
+        },
+        {
+          "eval_id": 10,
+          "name": "ade_class_011",
+          "raw_value": 11,
+          "target_id": 10
+        },
+        {
+          "eval_id": 11,
+          "name": "ade_class_012",
+          "raw_value": 12,
+          "target_id": 11
+        },
+        {
+          "eval_id": 12,
+          "name": "ade_class_013",
+          "raw_value": 13,
+          "target_id": 12
+        },
+        {
+          "eval_id": 13,
+          "name": "ade_class_014",
+          "raw_value": 14,
+          "target_id": 13
+        },
+        {
+          "eval_id": 14,
+          "name": "ade_class_015",
+          "raw_value": 15,
+          "target_id": 14
+        },
+        {
+          "eval_id": 15,
+          "name": "ade_class_016",
+          "raw_value": 16,
+          "target_id": 15
+        },
+        {
+          "eval_id": 16,
+          "name": "ade_class_017",
+          "raw_value": 17,
+          "target_id": 16
+        },
+        {
+          "eval_id": 17,
+          "name": "ade_class_018",
+          "raw_value": 18,
+          "target_id": 17
+        },
+        {
+          "eval_id": 18,
+          "name": "ade_class_019",
+          "raw_value": 19,
+          "target_id": 18
+        },
+        {
+          "eval_id": 19,
+          "name": "ade_class_020",
+          "raw_value": 20,
+          "target_id": 19
+        },
+        {
+          "eval_id": 20,
+          "name": "ade_class_021",
+          "raw_value": 21,
+          "target_id": 20
+        },
+        {
+          "eval_id": 21,
+          "name": "ade_class_022",
+          "raw_value": 22,
+          "target_id": 21
+        },
+        {
+          "eval_id": 22,
+          "name": "ade_class_023",
+          "raw_value": 23,
+          "target_id": 22
+        },
+        {
+          "eval_id": 23,
+          "name": "ade_class_024",
+          "raw_value": 24,
+          "target_id": 23
+        },
+        {
+          "eval_id": 24,
+          "name": "ade_class_025",
+          "raw_value": 25,
+          "target_id": 24
+        },
+        {
+          "eval_id": 25,
+          "name": "ade_class_026",
+          "raw_value": 26,
+          "target_id": 25
+        },
+        {
+          "eval_id": 26,
+          "name": "ade_class_027",
+          "raw_value": 27,
+          "target_id": 26
+        },
+        {
+          "eval_id": 27,
+          "name": "ade_class_028",
+          "raw_value": 28,
+          "target_id": 27
+        },
+        {
+          "eval_id": 28,
+          "name": "ade_class_029",
+          "raw_value": 29,
+          "target_id": 28
+        },
+        {
+          "eval_id": 29,
+          "name": "ade_class_030",
+          "raw_value": 30,
+          "target_id": 29
+        },
+        {
+          "eval_id": 30,
+          "name": "ade_class_031",
+          "raw_value": 31,
+          "target_id": 30
+        },
+        {
+          "eval_id": 31,
+          "name": "ade_class_032",
+          "raw_value": 32,
+          "target_id": 31
+        },
+        {
+          "eval_id": 32,
+          "name": "ade_class_033",
+          "raw_value": 33,
+          "target_id": 32
+        },
+        {
+          "eval_id": 33,
+          "name": "ade_class_034",
+          "raw_value": 34,
+          "target_id": 33
+        },
+        {
+          "eval_id": 34,
+          "name": "ade_class_035",
+          "raw_value": 35,
+          "target_id": 34
+        },
+        {
+          "eval_id": 35,
+          "name": "ade_class_036",
+          "raw_value": 36,
+          "target_id": 35
+        },
+        {
+          "eval_id": 36,
+          "name": "ade_class_037",
+          "raw_value": 37,
+          "target_id": 36
+        },
+        {
+          "eval_id": 37,
+          "name": "ade_class_038",
+          "raw_value": 38,
+          "target_id": 37
+        },
+        {
+          "eval_id": 38,
+          "name": "ade_class_039",
+          "raw_value": 39,
+          "target_id": 38
+        },
+        {
+          "eval_id": 39,
+          "name": "ade_class_040",
+          "raw_value": 40,
+          "target_id": 39
+        },
+        {
+          "eval_id": 40,
+          "name": "ade_class_041",
+          "raw_value": 41,
+          "target_id": 40
+        },
+        {
+          "eval_id": 41,
+          "name": "ade_class_042",
+          "raw_value": 42,
+          "target_id": 41
+        },
+        {
+          "eval_id": 42,
+          "name": "ade_class_043",
+          "raw_value": 43,
+          "target_id": 42
+        },
+        {
+          "eval_id": 43,
+          "name": "ade_class_044",
+          "raw_value": 44,
+          "target_id": 43
+        },
+        {
+          "eval_id": 44,
+          "name": "ade_class_045",
+          "raw_value": 45,
+          "target_id": 44
+        },
+        {
+          "eval_id": 45,
+          "name": "ade_class_046",
+          "raw_value": 46,
+          "target_id": 45
+        },
+        {
+          "eval_id": 46,
+          "name": "ade_class_047",
+          "raw_value": 47,
+          "target_id": 46
+        },
+        {
+          "eval_id": 47,
+          "name": "ade_class_048",
+          "raw_value": 48,
+          "target_id": 47
+        },
+        {
+          "eval_id": 48,
+          "name": "ade_class_049",
+          "raw_value": 49,
+          "target_id": 48
+        },
+        {
+          "eval_id": 49,
+          "name": "ade_class_050",
+          "raw_value": 50,
+          "target_id": 49
+        },
+        {
+          "eval_id": 50,
+          "name": "ade_class_051",
+          "raw_value": 51,
+          "target_id": 50
+        },
+        {
+          "eval_id": 51,
+          "name": "ade_class_052",
+          "raw_value": 52,
+          "target_id": 51
+        },
+        {
+          "eval_id": 52,
+          "name": "ade_class_053",
+          "raw_value": 53,
+          "target_id": 52
+        },
+        {
+          "eval_id": 53,
+          "name": "ade_class_054",
+          "raw_value": 54,
+          "target_id": 53
+        },
+        {
+          "eval_id": 54,
+          "name": "ade_class_055",
+          "raw_value": 55,
+          "target_id": 54
+        },
+        {
+          "eval_id": 55,
+          "name": "ade_class_056",
+          "raw_value": 56,
+          "target_id": 55
+        },
+        {
+          "eval_id": 56,
+          "name": "ade_class_057",
+          "raw_value": 57,
+          "target_id": 56
+        },
+        {
+          "eval_id": 57,
+          "name": "ade_class_058",
+          "raw_value": 58,
+          "target_id": 57
+        },
+        {
+          "eval_id": 58,
+          "name": "ade_class_059",
+          "raw_value": 59,
+          "target_id": 58
+        },
+        {
+          "eval_id": 59,
+          "name": "ade_class_060",
+          "raw_value": 60,
+          "target_id": 59
+        },
+        {
+          "eval_id": 60,
+          "name": "ade_class_061",
+          "raw_value": 61,
+          "target_id": 60
+        },
+        {
+          "eval_id": 61,
+          "name": "ade_class_062",
+          "raw_value": 62,
+          "target_id": 61
+        },
+        {
+          "eval_id": 62,
+          "name": "ade_class_063",
+          "raw_value": 63,
+          "target_id": 62
+        },
+        {
+          "eval_id": 63,
+          "name": "ade_class_064",
+          "raw_value": 64,
+          "target_id": 63
+        },
+        {
+          "eval_id": 64,
+          "name": "ade_class_065",
+          "raw_value": 65,
+          "target_id": 64
+        },
+        {
+          "eval_id": 65,
+          "name": "ade_class_066",
+          "raw_value": 66,
+          "target_id": 65
+        },
+        {
+          "eval_id": 66,
+          "name": "ade_class_067",
+          "raw_value": 67,
+          "target_id": 66
+        },
+        {
+          "eval_id": 67,
+          "name": "ade_class_068",
+          "raw_value": 68,
+          "target_id": 67
+        },
+        {
+          "eval_id": 68,
+          "name": "ade_class_069",
+          "raw_value": 69,
+          "target_id": 68
+        },
+        {
+          "eval_id": 69,
+          "name": "ade_class_070",
+          "raw_value": 70,
+          "target_id": 69
+        },
+        {
+          "eval_id": 70,
+          "name": "ade_class_071",
+          "raw_value": 71,
+          "target_id": 70
+        },
+        {
+          "eval_id": 71,
+          "name": "ade_class_072",
+          "raw_value": 72,
+          "target_id": 71
+        },
+        {
+          "eval_id": 72,
+          "name": "ade_class_073",
+          "raw_value": 73,
+          "target_id": 72
+        },
+        {
+          "eval_id": 73,
+          "name": "ade_class_074",
+          "raw_value": 74,
+          "target_id": 73
+        },
+        {
+          "eval_id": 74,
+          "name": "ade_class_075",
+          "raw_value": 75,
+          "target_id": 74
+        },
+        {
+          "eval_id": 75,
+          "name": "ade_class_076",
+          "raw_value": 76,
+          "target_id": 75
+        },
+        {
+          "eval_id": 76,
+          "name": "ade_class_077",
+          "raw_value": 77,
+          "target_id": 76
+        },
+        {
+          "eval_id": 77,
+          "name": "ade_class_078",
+          "raw_value": 78,
+          "target_id": 77
+        },
+        {
+          "eval_id": 78,
+          "name": "ade_class_079",
+          "raw_value": 79,
+          "target_id": 78
+        },
+        {
+          "eval_id": 79,
+          "name": "ade_class_080",
+          "raw_value": 80,
+          "target_id": 79
+        },
+        {
+          "eval_id": 80,
+          "name": "ade_class_081",
+          "raw_value": 81,
+          "target_id": 80
+        },
+        {
+          "eval_id": 81,
+          "name": "ade_class_082",
+          "raw_value": 82,
+          "target_id": 81
+        },
+        {
+          "eval_id": 82,
+          "name": "ade_class_083",
+          "raw_value": 83,
+          "target_id": 82
+        },
+        {
+          "eval_id": 83,
+          "name": "ade_class_084",
+          "raw_value": 84,
+          "target_id": 83
+        },
+        {
+          "eval_id": 84,
+          "name": "ade_class_085",
+          "raw_value": 85,
+          "target_id": 84
+        },
+        {
+          "eval_id": 85,
+          "name": "ade_class_086",
+          "raw_value": 86,
+          "target_id": 85
+        },
+        {
+          "eval_id": 86,
+          "name": "ade_class_087",
+          "raw_value": 87,
+          "target_id": 86
+        },
+        {
+          "eval_id": 87,
+          "name": "ade_class_088",
+          "raw_value": 88,
+          "target_id": 87
+        },
+        {
+          "eval_id": 88,
+          "name": "ade_class_089",
+          "raw_value": 89,
+          "target_id": 88
+        },
+        {
+          "eval_id": 89,
+          "name": "ade_class_090",
+          "raw_value": 90,
+          "target_id": 89
+        },
+        {
+          "eval_id": 90,
+          "name": "ade_class_091",
+          "raw_value": 91,
+          "target_id": 90
+        },
+        {
+          "eval_id": 91,
+          "name": "ade_class_092",
+          "raw_value": 92,
+          "target_id": 91
+        },
+        {
+          "eval_id": 92,
+          "name": "ade_class_093",
+          "raw_value": 93,
+          "target_id": 92
+        },
+        {
+          "eval_id": 93,
+          "name": "ade_class_094",
+          "raw_value": 94,
+          "target_id": 93
+        },
+        {
+          "eval_id": 94,
+          "name": "ade_class_095",
+          "raw_value": 95,
+          "target_id": 94
+        },
+        {
+          "eval_id": 95,
+          "name": "ade_class_096",
+          "raw_value": 96,
+          "target_id": 95
+        },
+        {
+          "eval_id": 96,
+          "name": "ade_class_097",
+          "raw_value": 97,
+          "target_id": 96
+        },
+        {
+          "eval_id": 97,
+          "name": "ade_class_098",
+          "raw_value": 98,
+          "target_id": 97
+        },
+        {
+          "eval_id": 98,
+          "name": "ade_class_099",
+          "raw_value": 99,
+          "target_id": 98
+        },
+        {
+          "eval_id": 99,
+          "name": "ade_class_100",
+          "raw_value": 100,
+          "target_id": 99
+        },
+        {
+          "eval_id": 100,
+          "name": "ade_class_101",
+          "raw_value": 101,
+          "target_id": 100
+        },
+        {
+          "eval_id": 101,
+          "name": "ade_class_102",
+          "raw_value": 102,
+          "target_id": 101
+        },
+        {
+          "eval_id": 102,
+          "name": "ade_class_103",
+          "raw_value": 103,
+          "target_id": 102
+        },
+        {
+          "eval_id": 103,
+          "name": "ade_class_104",
+          "raw_value": 104,
+          "target_id": 103
+        },
+        {
+          "eval_id": 104,
+          "name": "ade_class_105",
+          "raw_value": 105,
+          "target_id": 104
+        },
+        {
+          "eval_id": 105,
+          "name": "ade_class_106",
+          "raw_value": 106,
+          "target_id": 105
+        },
+        {
+          "eval_id": 106,
+          "name": "ade_class_107",
+          "raw_value": 107,
+          "target_id": 106
+        },
+        {
+          "eval_id": 107,
+          "name": "ade_class_108",
+          "raw_value": 108,
+          "target_id": 107
+        },
+        {
+          "eval_id": 108,
+          "name": "ade_class_109",
+          "raw_value": 109,
+          "target_id": 108
+        },
+        {
+          "eval_id": 109,
+          "name": "ade_class_110",
+          "raw_value": 110,
+          "target_id": 109
+        },
+        {
+          "eval_id": 110,
+          "name": "ade_class_111",
+          "raw_value": 111,
+          "target_id": 110
+        },
+        {
+          "eval_id": 111,
+          "name": "ade_class_112",
+          "raw_value": 112,
+          "target_id": 111
+        },
+        {
+          "eval_id": 112,
+          "name": "ade_class_113",
+          "raw_value": 113,
+          "target_id": 112
+        },
+        {
+          "eval_id": 113,
+          "name": "ade_class_114",
+          "raw_value": 114,
+          "target_id": 113
+        },
+        {
+          "eval_id": 114,
+          "name": "ade_class_115",
+          "raw_value": 115,
+          "target_id": 114
+        },
+        {
+          "eval_id": 115,
+          "name": "ade_class_116",
+          "raw_value": 116,
+          "target_id": 115
+        },
+        {
+          "eval_id": 116,
+          "name": "ade_class_117",
+          "raw_value": 117,
+          "target_id": 116
+        },
+        {
+          "eval_id": 117,
+          "name": "ade_class_118",
+          "raw_value": 118,
+          "target_id": 117
+        },
+        {
+          "eval_id": 118,
+          "name": "ade_class_119",
+          "raw_value": 119,
+          "target_id": 118
+        },
+        {
+          "eval_id": 119,
+          "name": "ade_class_120",
+          "raw_value": 120,
+          "target_id": 119
+        },
+        {
+          "eval_id": 120,
+          "name": "ade_class_121",
+          "raw_value": 121,
+          "target_id": 120
+        },
+        {
+          "eval_id": 121,
+          "name": "ade_class_122",
+          "raw_value": 122,
+          "target_id": 121
+        },
+        {
+          "eval_id": 122,
+          "name": "ade_class_123",
+          "raw_value": 123,
+          "target_id": 122
+        },
+        {
+          "eval_id": 123,
+          "name": "ade_class_124",
+          "raw_value": 124,
+          "target_id": 123
+        },
+        {
+          "eval_id": 124,
+          "name": "ade_class_125",
+          "raw_value": 125,
+          "target_id": 124
+        },
+        {
+          "eval_id": 125,
+          "name": "ade_class_126",
+          "raw_value": 126,
+          "target_id": 125
+        },
+        {
+          "eval_id": 126,
+          "name": "ade_class_127",
+          "raw_value": 127,
+          "target_id": 126
+        },
+        {
+          "eval_id": 127,
+          "name": "ade_class_128",
+          "raw_value": 128,
+          "target_id": 127
+        },
+        {
+          "eval_id": 128,
+          "name": "ade_class_129",
+          "raw_value": 129,
+          "target_id": 128
+        },
+        {
+          "eval_id": 129,
+          "name": "ade_class_130",
+          "raw_value": 130,
+          "target_id": 129
+        },
+        {
+          "eval_id": 130,
+          "name": "ade_class_131",
+          "raw_value": 131,
+          "target_id": 130
+        },
+        {
+          "eval_id": 131,
+          "name": "ade_class_132",
+          "raw_value": 132,
+          "target_id": 131
+        },
+        {
+          "eval_id": 132,
+          "name": "ade_class_133",
+          "raw_value": 133,
+          "target_id": 132
+        },
+        {
+          "eval_id": 133,
+          "name": "ade_class_134",
+          "raw_value": 134,
+          "target_id": 133
+        },
+        {
+          "eval_id": 134,
+          "name": "ade_class_135",
+          "raw_value": 135,
+          "target_id": 134
+        },
+        {
+          "eval_id": 135,
+          "name": "ade_class_136",
+          "raw_value": 136,
+          "target_id": 135
+        },
+        {
+          "eval_id": 136,
+          "name": "ade_class_137",
+          "raw_value": 137,
+          "target_id": 136
+        },
+        {
+          "eval_id": 137,
+          "name": "ade_class_138",
+          "raw_value": 138,
+          "target_id": 137
+        },
+        {
+          "eval_id": 138,
+          "name": "ade_class_139",
+          "raw_value": 139,
+          "target_id": 138
+        },
+        {
+          "eval_id": 139,
+          "name": "ade_class_140",
+          "raw_value": 140,
+          "target_id": 139
+        },
+        {
+          "eval_id": 140,
+          "name": "ade_class_141",
+          "raw_value": 141,
+          "target_id": 140
+        },
+        {
+          "eval_id": 141,
+          "name": "ade_class_142",
+          "raw_value": 142,
+          "target_id": 141
+        },
+        {
+          "eval_id": 142,
+          "name": "ade_class_143",
+          "raw_value": 143,
+          "target_id": 142
+        },
+        {
+          "eval_id": 143,
+          "name": "ade_class_144",
+          "raw_value": 144,
+          "target_id": 143
+        },
+        {
+          "eval_id": 144,
+          "name": "ade_class_145",
+          "raw_value": 145,
+          "target_id": 144
+        },
+        {
+          "eval_id": 145,
+          "name": "ade_class_146",
+          "raw_value": 146,
+          "target_id": 145
+        },
+        {
+          "eval_id": 146,
+          "name": "ade_class_147",
+          "raw_value": 147,
+          "target_id": 146
+        },
+        {
+          "eval_id": 147,
+          "name": "ade_class_148",
+          "raw_value": 148,
+          "target_id": 147
+        },
+        {
+          "eval_id": 148,
+          "name": "ade_class_149",
+          "raw_value": 149,
+          "target_id": 148
+        },
+        {
+          "eval_id": 149,
+          "name": "ade_class_150",
+          "raw_value": 150,
+          "target_id": 149
+        }
+      ],
+      "convention_id": "ade20k_style_one_based",
+      "ignore_index": 255,
+      "ignored_raw": [
+        0
+      ],
+      "kind": "ade20k_one_based",
+      "notes": "ADE20K-style one-based raw ids 1..150 mapped to 0..149; raw 0 is deliberately ignored.",
+      "num_classes": 150,
+      "png_modes_tested": [
+        "L",
+        "P"
+      ],
+      "size": 128
+    },
+    {
+      "adapters_tested": [
+        "hf_segformer",
+        "numpy",
+        "pillow",
+        "torchvision"
+      ],
+      "all_cases_clean": true,
+      "cases": [
+        {
+          "adapter": "pillow",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "binary_background_foreground__pillow__L",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 3
+        },
+        {
+          "adapter": "pillow",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "binary_background_foreground__pillow__P",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 3
+        },
+        {
+          "adapter": "numpy",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "binary_background_foreground__numpy__L",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 3
+        },
+        {
+          "adapter": "numpy",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "binary_background_foreground__numpy__P",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 3
+        },
+        {
+          "adapter": "torchvision",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "binary_background_foreground__torchvision__L",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 3
+        },
+        {
+          "adapter": "torchvision",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "binary_background_foreground__torchvision__P",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 3
+        },
+        {
+          "adapter": "hf_segformer",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "binary_background_foreground__hf_segformer__L",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 3
+        },
+        {
+          "adapter": "hf_segformer",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "binary_background_foreground__hf_segformer__P",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 3
+        }
+      ],
+      "classes": [
+        {
+          "eval_id": 0,
+          "name": "background",
+          "raw_value": 0,
+          "target_id": 0
+        },
+        {
+          "eval_id": 1,
+          "name": "foreground",
+          "raw_value": 1,
+          "target_id": 1
+        }
+      ],
+      "convention_id": "binary_background_foreground",
+      "ignore_index": 255,
+      "ignored_raw": [
+        255
+      ],
+      "kind": "binary",
+      "notes": "Binary background=0, foreground=1; raw 255 is ignored.",
+      "num_classes": 2,
+      "png_modes_tested": [
+        "L",
+        "P"
+      ],
+      "size": 64
+    },
+    {
+      "adapters_tested": [
+        "hf_segformer",
+        "numpy",
+        "pillow",
+        "torchvision"
+      ],
+      "all_cases_clean": true,
+      "cases": [
+        {
+          "adapter": "pillow",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "custom_8class__pillow__L",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 9
+        },
+        {
+          "adapter": "pillow",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "custom_8class__pillow__P",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 9
+        },
+        {
+          "adapter": "numpy",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "custom_8class__numpy__L",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 9
+        },
+        {
+          "adapter": "numpy",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "custom_8class__numpy__P",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 9
+        },
+        {
+          "adapter": "torchvision",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "custom_8class__torchvision__L",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 9
+        },
+        {
+          "adapter": "torchvision",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "custom_8class__torchvision__P",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 9
+        },
+        {
+          "adapter": "hf_segformer",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "custom_8class__hf_segformer__L",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "L",
+          "loss_error": false,
+          "png_mode": "L",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 9
+        },
+        {
+          "adapter": "hf_segformer",
+          "all_classes_eval_correct": true,
+          "all_classes_mapped_correct": true,
+          "all_classes_present": true,
+          "all_classes_supervised_correct": true,
+          "case_id": "custom_8class__hf_segformer__P",
+          "class_pixels": 4032,
+          "clean": true,
+          "declared_values_present": true,
+          "eval_valid_pixels": 4032,
+          "findings_count": 0,
+          "ignored_regions_suppressed": true,
+          "image_mode": "P",
+          "loss_error": false,
+          "png_mode": "P",
+          "png_raw_roundtrip": true,
+          "processed_values_count": 9
+        }
+      ],
+      "classes": [
+        {
+          "eval_id": 0,
+          "name": "background",
+          "raw_value": 0,
+          "target_id": 0
+        },
+        {
+          "eval_id": 1,
+          "name": "road",
+          "raw_value": 1,
+          "target_id": 1
+        },
+        {
+          "eval_id": 2,
+          "name": "vegetation",
+          "raw_value": 2,
+          "target_id": 2
+        },
+        {
+          "eval_id": 3,
+          "name": "building",
+          "raw_value": 3,
+          "target_id": 3
+        },
+        {
+          "eval_id": 4,
+          "name": "person",
+          "raw_value": 4,
+          "target_id": 4
+        },
+        {
+          "eval_id": 5,
+          "name": "vehicle",
+          "raw_value": 5,
+          "target_id": 5
+        },
+        {
+          "eval_id": 6,
+          "name": "sky",
+          "raw_value": 6,
+          "target_id": 6
+        },
+        {
+          "eval_id": 7,
+          "name": "obstacle",
+          "raw_value": 7,
+          "target_id": 7
+        }
+      ],
+      "convention_id": "custom_8class",
+      "ignore_index": 255,
+      "ignored_raw": [
+        255
+      ],
+      "kind": "custom_8class",
+      "notes": "Eight-class custom synthetic mapping raw 0..7 -> target 0..7; raw 255 ignored.",
+      "num_classes": 8,
+      "png_modes_tested": [
+        "L",
+        "P"
+      ],
+      "size": 64
+    }
+  ],
+  "torchvision_version": "0.23.0+cpu",
+  "total_cases": 40
+}

@@ -1,0 +1,221 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "Cover all 19 Cityscapes training classes, ADE20K-style one-based mapping, binary background/foreground and 8-class custom, with both palette-indexed and grayscale PNGs through real adapters.",
+      "id": "S1",
+      "observed": {
+        "adapters_covered": [
+          "hf_segformer",
+          "numpy",
+          "pillow",
+          "torchvision"
+        ],
+        "ade_one_based_classes": 150,
+        "all_case_checks_passed": true,
+        "binary_classes": 2,
+        "cityscapes_metadata_matches_torchvision": true,
+        "cityscapes_raw_metadata_matches_torchvision": true,
+        "cityscapes_training_classes": 19,
+        "convention_kinds": [
+          "ade20k_one_based",
+          "binary",
+          "cityscapes_raw_ids",
+          "cityscapes_training_ids",
+          "custom_8class"
+        ],
+        "conventions": 5,
+        "custom_8class_classes": 8,
+        "png_modes_by_convention": {
+          "ade20k_style_one_based": [
+            "L",
+            "P"
+          ],
+          "binary_background_foreground": [
+            "L",
+            "P"
+          ],
+          "cityscapes_raw_ids": [
+            "L",
+            "P"
+          ],
+          "cityscapes_train_ids": [
+            "L",
+            "P"
+          ],
+          "custom_8class": [
+            "L",
+            "P"
+          ]
+        },
+        "problems": [],
+        "total_cases": 40
+      },
+      "passed": true,
+      "threshold": "all 4 required conventions + Torchvision Cityscapes 19-class metadata match; PNG modes P and L; all real-run cases clean/correct"
+    },
+    {
+      "description": "pytest tests/label_reduction reproduces class-zero disappearance under inappropriate SegFormer reduction, double reduction of preconverted labels, and inconsistent loss ignore index, each with predicted affected-class set.",
+      "id": "S2",
+      "observed": {
+        "cases": {
+          "double_reduction_preconverted": {
+            "affected_count": 150,
+            "class_zero_deleted": true,
+            "class_zero_name": "ade_class_001",
+            "class_zero_processed_values": [
+              255
+            ],
+            "failure_specific_checks": true,
+            "predicted_equals_observed": true,
+            "present": true
+          },
+          "inconsistent_loss_ignore_index": {
+            "affected_count": 1,
+            "class_zero_deleted": true,
+            "class_zero_name": "road",
+            "class_zero_processed_values": [
+              0
+            ],
+            "failure_specific_checks": true,
+            "predicted_equals_observed": true,
+            "present": true
+          },
+          "segformer_inappropriate_reduction": {
+            "affected_count": 19,
+            "class_zero_deleted": true,
+            "class_zero_name": "road",
+            "class_zero_processed_values": [
+              255
+            ],
+            "failure_specific_checks": true,
+            "predicted_equals_observed": true,
+            "present": true
+          }
+        },
+        "expected_hf_processor_class": "SegformerImageProcessor",
+        "problems": [],
+        "pytest_errors": 0,
+        "pytest_failed": 0,
+        "pytest_passed": 5,
+        "pytest_returncode": 0,
+        "real_hf_and_pytorch": true,
+        "real_hf_processor_class": "SegformerImageProcessor"
+      },
+      "passed": true,
+      "threshold": "pytest tests/label_reduction passes (>=3 tests, 0 failed); all 3 required cases match predicted vs observed affected-class sets and delete class zero"
+    },
+    {
+      "description": "160 unsafe configurations across 5 mechanisms + 80 clean controls; >=156/160 detections and <=1 false positive.",
+      "id": "S3",
+      "observed": {
+        "clean_total": 80,
+        "detections": 160,
+        "false_positives": 0,
+        "in_range_silent_detected": 136,
+        "inconsistent_flags": 0,
+        "mechanisms": 5,
+        "per_mechanism_detected": {
+          "double_reduction": 32,
+          "eval_mapping_mismatch": 32,
+          "ignore_index_mismatch": 32,
+          "inappropriate_reduction": 32,
+          "mapping_shift_or_passthrough": 32
+        },
+        "per_mechanism_total": {
+          "double_reduction": 32,
+          "eval_mapping_mismatch": 32,
+          "ignore_index_mismatch": 32,
+          "inappropriate_reduction": 32,
+          "mapping_shift_or_passthrough": 32
+        },
+        "unsafe_total": 160
+      },
+      "passed": true,
+      "threshold": "unsafe=160 (5 mechanisms x 32), clean=80, detections>=156, false_positives<=1"
+    },
+    {
+      "description": "gradient_oracle.json shows 100% agreement between predicted supervised channels and observed nonzero loss-gradient patterns across >=500 diagnostic regions; valid nonignored regions use reduction='none'.",
+      "id": "S4",
+      "observed": {
+        "agreement_count": 1736,
+        "agreement_rate": 1.0,
+        "ignored_regions": 152,
+        "recomputed_mismatches": 0,
+        "region_count": 1736,
+        "top_level_reduction": "none",
+        "valid_nonignored_reduction_none_failures": 0,
+        "valid_nonignored_regions": 1584
+      },
+      "passed": true,
+      "threshold": "region_count>=500, agreement_rate==1.0, valid nonignored regions all reduction='none'"
+    },
+    {
+      "description": "On 60 cases with unambiguous declared mapping, >=57 verified repairs, zero newly ignored valid pixels and zero incorrect recommended repairs.",
+      "id": "S5",
+      "observed": {
+        "cases_total": 60,
+        "inconsistent_flags": 0,
+        "incorrect_recommended_repairs": 0,
+        "newly_ignored_valid_pixels_total": 0,
+        "proposed_config_files_mismatched": 0,
+        "proposed_config_files_missing": 0,
+        "recommended_repairs": 60,
+        "unambiguous_declared_cases": 60,
+        "valid_pixels_ignored_after_total": 0,
+        "verified_repairs": 60
+      },
+      "passed": true,
+      "threshold": "cases=60, verified>=57, newly_ignored==0, valid_ignored_after==0, incorrect_recommended==0"
+    }
+  ],
+  "criteria_source": "proposals/batch-09-selected.md (maskroute), copied verbatim to GATE.md before implementation",
+  "gate_passed": true,
+  "kill_criteria": [
+    {
+      "description": "Tool infers intended class meaning without declaration.",
+      "id": "K1",
+      "observed": {
+        "all_probes_refused": true,
+        "all_signatures_require_declaration": true,
+        "derived_inferred_mappings": 0,
+        "inferred_mapping_api_symbols": [],
+        "probes_passed": 17,
+        "probes_total": 17,
+        "records_missing_declaration": 0,
+        "reported_inferred_mappings": 0,
+        "signature_requires_declaration": {
+          "propose_repair": true,
+          "trace_pipeline": true,
+          "verify_repair": true
+        }
+      },
+      "triggered": false
+    },
+    {
+      "description": "Tool only identifies out-of-range labels.",
+      "id": "K2",
+      "observed": {
+        "detected_unsafe_total": 160,
+        "in_range_silent_detected": 136,
+        "only_out_of_range": false,
+        "threshold_in_range_silent_detected": 80
+      },
+      "triggered": false
+    },
+    {
+      "description": "Tool fails to distinguish deliberately ignored background from accidentally deleted class.",
+      "id": "K3",
+      "observed": {
+        "accidental_class_zero_deletion_detected": true,
+        "deliberate_background_zero_findings": true,
+        "pairs_distinguished": 8,
+        "pairs_total": 8,
+        "pipeline_identical_all": true
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "project": "maskroute"
+}

@@ -1,0 +1,19 @@
+{
+  "eval": {
+    "ignore_index": 255,
+    "label_map": null,
+    "num_classes": 19
+  },
+  "loss": {
+    "ignore_index": 255,
+    "num_classes": 19,
+    "reduction": "none"
+  },
+  "preprocess": {
+    "adapter": "pillow",
+    "do_reduce_labels": false,
+    "lut": null,
+    "resize": null,
+    "use_declared_lut": true
+  }
+}

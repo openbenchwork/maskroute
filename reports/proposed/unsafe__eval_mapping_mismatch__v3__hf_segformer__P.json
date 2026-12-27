@@ -1,0 +1,19 @@
+{
+  "eval": {
+    "ignore_index": 255,
+    "label_map": null,
+    "num_classes": 8
+  },
+  "loss": {
+    "ignore_index": 255,
+    "num_classes": 8,
+    "reduction": "none"
+  },
+  "preprocess": {
+    "adapter": "hf_segformer",
+    "do_reduce_labels": false,
+    "lut": null,
+    "resize": null,
+    "use_declared_lut": true
+  }
+}

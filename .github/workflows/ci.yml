@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    name: Offline units, lint, gate freshness, packaging
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Install pinned Python
+        run: uv python install 3.12.13
+      - name: Sync locked environment
+        run: uv sync --locked --extra dev
+      - name: Lint
+        run: uv run ruff check .
+      - name: Offline tests
+        run: uv run pytest -q -m "not live"
+      - name: Recompute gate from checked-in reports (runs tests/label_reduction)
+        run: uv run python experiments/check_gate.py
+      - name: Verify checked-in gate.json freshness
+        run: git diff --exit-code reports/gate.json
+      - name: Build distribution
+        run: uv build
+
+  live:
+    name: Full real-tool tests and deterministic report regeneration
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      TOKENIZERS_PARALLELISM: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Install pinned Python
+        run: uv python install 3.12.13
+      - name: Sync locked environment
+        run: uv sync --locked --extra dev
+      - name: Regenerate all reports and gate from real pinned libraries
+        run: uv run python experiments/run_all.py
+      - name: Assert gate passed
+        run: uv run python -c "import json; g=json.load(open('reports/gate.json')); assert g['gate_passed'] and g['all_success_passed'] and not g['kill_triggered'], g"
+      - name: Verify regenerated reports match checked-in evidence
+        run: git diff --exit-code reports/
+      - name: Full test suite including live tests
+        run: uv run pytest -q
